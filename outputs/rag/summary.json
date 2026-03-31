@@ -1,0 +1,9 @@
+{
+  "chunks": 20849,
+  "qa_total": 33520,
+  "qa_train": 23464,
+  "qa_val": 5028,
+  "qa_test": 5028,
+  "chunk_size": 700,
+  "chunk_overlap": 140
+}

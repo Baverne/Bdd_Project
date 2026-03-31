@@ -1,0 +1,80 @@
+[
+  {
+    "condition": "bm25_raw",
+    "retrieval": {
+      "MRR": 0.006666666666666666,
+      "Recall@k": 0.01,
+      "nDCG@k": 0.0075
+    },
+    "generation": {
+      "ROUGE-1": 0.29875627507666175,
+      "ROUGE-2": 0.1411991877793251,
+      "ROUGE-L": 0.22404732890149714
+    }
+  },
+  {
+    "condition": "bm25_expanded",
+    "retrieval": {
+      "MRR": 0.006,
+      "Recall@k": 0.01,
+      "nDCG@k": 0.006934264036172708
+    },
+    "generation": {
+      "ROUGE-1": 0.289751868091714,
+      "ROUGE-2": 0.12943938131794464,
+      "ROUGE-L": 0.21254790323631217
+    }
+  },
+  {
+    "condition": "dense_raw",
+    "retrieval": {
+      "MRR": 0.747,
+      "Recall@k": 0.915,
+      "nDCG@k": 0.7888213002818816
+    },
+    "generation": {
+      "ROUGE-1": 0.296881033908295,
+      "ROUGE-2": 0.14561919812658755,
+      "ROUGE-L": 0.2251464162046619
+    }
+  },
+  {
+    "condition": "dense_expanded",
+    "retrieval": {
+      "MRR": 0.47625,
+      "Recall@k": 0.665,
+      "nDCG@k": 0.523652642678476
+    },
+    "generation": {
+      "ROUGE-1": 0.29528409806117817,
+      "ROUGE-2": 0.14485749146660679,
+      "ROUGE-L": 0.22342837806383842
+    }
+  },
+  {
+    "condition": "splade_raw",
+    "retrieval": {
+      "MRR": 0.001,
+      "Recall@k": 0.005,
+      "nDCG@k": 0.001934264036172708
+    },
+    "generation": {
+      "ROUGE-1": 0.300984663769033,
+      "ROUGE-2": 0.13559958952148182,
+      "ROUGE-L": 0.21977715013600863
+    }
+  },
+  {
+    "condition": "splade_expanded",
+    "retrieval": {
+      "MRR": 0.0,
+      "Recall@k": 0.0,
+      "nDCG@k": 0.0
+    },
+    "generation": {
+      "ROUGE-1": 0.3016196568546332,
+      "ROUGE-2": 0.14195129331848766,
+      "ROUGE-L": 0.22257419216081842
+    }
+  }
+]
