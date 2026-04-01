@@ -1,0 +1,8 @@
+{
+  "n_triplets": 18,
+  "mean_pos_score": 15809.432766384549,
+  "mean_neg_score": 15743.203667534723,
+  "mean_margin": 66.22909884982639,
+  "median_margin": 664.0322265625,
+  "positive_margin_ratio": 0.6666666666666666
+}

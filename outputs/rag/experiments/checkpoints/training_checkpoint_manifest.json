@@ -1,0 +1,15 @@
+{
+  "triplets_path": "outputs\\rag\\training_triplets.jsonl",
+  "num_triplets_used": 18,
+  "max_train_samples": 20,
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "splade_model": "distilbert-base-uncased",
+  "saved_files": {
+    "dense_delta": "dense_delta.npy",
+    "splade_delta": "splade_delta.pt",
+    "bm25_expansion_terms": "bm25_expansion_terms.txt",
+    "splade_triplet_diagnostics": "splade_triplet_diagnostics.json",
+    "splade_score_histograms": "splade_score_histograms.png",
+    "splade_margin_distribution": "splade_margin_distribution.png"
+  }
+}

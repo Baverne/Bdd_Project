@@ -1,80 +1,50 @@
 [
   {
-    "condition": "bm25_raw",
-    "retrieval": {
-      "MRR": 0.006666666666666666,
-      "Recall@k": 0.01,
-      "nDCG@k": 0.0075
-    },
-    "generation": {
-      "ROUGE-1": 0.29875627507666175,
-      "ROUGE-2": 0.1411991877793251,
-      "ROUGE-L": 0.22404732890149714
-    }
-  },
-  {
-    "condition": "bm25_expanded",
-    "retrieval": {
-      "MRR": 0.006,
-      "Recall@k": 0.01,
-      "nDCG@k": 0.006934264036172708
-    },
-    "generation": {
-      "ROUGE-1": 0.289751868091714,
-      "ROUGE-2": 0.12943938131794464,
-      "ROUGE-L": 0.21254790323631217
-    }
-  },
-  {
     "condition": "dense_raw",
     "retrieval": {
-      "MRR": 0.747,
-      "Recall@k": 0.915,
-      "nDCG@k": 0.7888213002818816
+      "MRR": 1.0,
+      "nDCG@k": 1.0
     },
-    "generation": {
-      "ROUGE-1": 0.296881033908295,
-      "ROUGE-2": 0.14561919812658755,
-      "ROUGE-L": 0.2251464162046619
-    }
+    "generation_rouge": {
+      "ROUGE-1": 0.20833333333333334,
+      "ROUGE-2": 0.0,
+      "ROUGE-L": 0.14583333333333331
+    },
+    "baseline_no_rag_generation_rouge": {
+      "ROUGE-1": 0.2549019607843137,
+      "ROUGE-2": 0.04,
+      "ROUGE-L": 0.11764705882352941
+    },
+    "qa_quality": {
+      "skipped": true
+    },
+    "baseline_no_rag_qa_quality": {
+      "skipped": true
+    },
+    "samples_path": "outputs\\rag\\experiments\\samples\\samples_dense_raw.jsonl"
   },
   {
-    "condition": "dense_expanded",
-    "retrieval": {
-      "MRR": 0.47625,
-      "Recall@k": 0.665,
-      "nDCG@k": 0.523652642678476
-    },
-    "generation": {
-      "ROUGE-1": 0.29528409806117817,
-      "ROUGE-2": 0.14485749146660679,
-      "ROUGE-L": 0.22342837806383842
-    }
-  },
-  {
-    "condition": "splade_raw",
-    "retrieval": {
-      "MRR": 0.001,
-      "Recall@k": 0.005,
-      "nDCG@k": 0.001934264036172708
-    },
-    "generation": {
-      "ROUGE-1": 0.300984663769033,
-      "ROUGE-2": 0.13559958952148182,
-      "ROUGE-L": 0.21977715013600863
-    }
-  },
-  {
-    "condition": "splade_expanded",
+    "condition": "bm25_raw",
     "retrieval": {
       "MRR": 0.0,
-      "Recall@k": 0.0,
       "nDCG@k": 0.0
     },
-    "generation": {
-      "ROUGE-1": 0.3016196568546332,
-      "ROUGE-2": 0.14195129331848766,
-      "ROUGE-L": 0.22257419216081842
-    }
+    "generation_rouge": {
+      "ROUGE-1": 0.3448275862068966,
+      "ROUGE-2": 0.09411764705882353,
+      "ROUGE-L": 0.20689655172413793
+    },
+    "baseline_no_rag_generation_rouge": {
+      "ROUGE-1": 0.2549019607843137,
+      "ROUGE-2": 0.04,
+      "ROUGE-L": 0.11764705882352941
+    },
+    "qa_quality": {
+      "skipped": true
+    },
+    "baseline_no_rag_qa_quality": {
+      "skipped": true
+    },
+    "samples_path": "outputs\\rag\\experiments\\samples\\samples_bm25_raw.jsonl"
   }
 ]

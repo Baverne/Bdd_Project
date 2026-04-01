@@ -1,0 +1,594 @@
+{"query": "\"What is the main purpose of medical research?\"", "positive_doc_idx": 4572, "negative_doc_idx": 3358, "iteration": 1}
+{"query": "\"Can you describe the process of DNA replication?\"", "positive_doc_idx": 4572, "negative_doc_idx": 3358, "iteration": 1}
+{"query": "According to the information provided, what is the recommended dosage for Spiramycine when treating Toxoplasmosis seroconversion during pregnancy?", "positive_doc_idx": 13825, "negative_doc_idx": 1041, "iteration": 2}
+{"query": "How long does the treatment of Toxoplasmosis seroconversion require after giving birth?", "positive_doc_idx": 13825, "negative_doc_idx": 1041, "iteration": 2}
+{"query": "According to the information provided in item 340 - Accidents vasculaires cérébraux, what is the recommended next imaging study for further workup of an incidental non-cystic liver lesion on ultrasound in a patient with a known extra-hepatic malignancy or no liver disease?", "positive_doc_idx": 7623, "negative_doc_idx": 16559, "iteration": 3}
+{"query": "What medication is commonly prescribed to treat bacterial endocarditis?", "positive_doc_idx": 7623, "negative_doc_idx": 16559, "iteration": 3}
+{"query": "Which substance is commonly used to treat hypertension according to the document?", "positive_doc_idx": 19309, "negative_doc_idx": 9115, "iteration": 5}
+{"query": "Quelles sont les causes possibles pour l'insuffisance rénal ?", "positive_doc_idx": 3349, "negative_doc_idx": 3039, "iteration": 7}
+{"query": "How many new cases of malignant tumors are reported annually in France?", "positive_doc_idx": 11270, "negative_doc_idx": 19782, "iteration": 8}
+{"query": "What percentage of adults have gliomas compared to other tumor histologies?", "positive_doc_idx": 11270, "negative_doc_idx": 19782, "iteration": 8}
+{"query": "What are the typical signs and symptoms of Narcolepsy Type 1 according to the document?", "positive_doc_idx": 17571, "negative_doc_idx": 4090, "iteration": 9}
+{"query": "How often do Narcolepsy Type 1 patients experience cataplexy compared to other forms of narcolepsy?", "positive_doc_idx": 17571, "negative_doc_idx": 4090, "iteration": 9}
+{"query": "Dans quelle mesure la dysuria de la patiente pourrait-elle affecter ses performances professionnelles ?", "positive_doc_idx": 9606, "negative_doc_idx": 20599, "iteration": 10}
+{"query": "Comment la constipation peut-elle influencer la qualité de vie de la patiente ?", "positive_doc_idx": 9606, "negative_doc_idx": 20599, "iteration": 10}
+{"query": "What is the recommended vaccine against varicella and when should it be administered?", "positive_doc_idx": 2279, "negative_doc_idx": 1501, "iteration": 11}
+{"query": "What are the precautions to take if someone has", "positive_doc_idx": 2279, "negative_doc_idx": 1501, "iteration": 11}
+{"query": "What is the primary cause of kidney stones?", "positive_doc_idx": 20830, "negative_doc_idx": 11954, "iteration": 13}
+{"query": "In which organ does the kidney receive its blood supply?", "positive_doc_idx": 20830, "negative_doc_idx": 11954, "iteration": 13}
+{"query": "Quels sont les facteurs environnementaux qui restent extrêmement mal connus concernant les troubles anxieux liés au TOC, selon vos informations?", "positive_doc_idx": 17502, "negative_doc_idx": 8021, "iteration": 15}
+{"query": "Comment peut-on identifier le trouble et ses traits fondamentaux chez un patient atteint du TOC, basée sur votre expérience avec ces troubles anxieux?", "positive_doc_idx": 17502, "negative_doc_idx": 8021, "iteration": 15}
+{"query": "How long after ingesting lithium must a person avoid consuming metformin to minimize potential toxicity?", "positive_doc_idx": 8845, "negative_doc_idx": 18250, "iteration": 16}
+{"query": "Which antihypertensive drug is most commonly associated with the side effects of lithium?", "positive_doc_idx": 8845, "negative_doc_idx": 18250, "iteration": 16}
+{"query": "How does mycobacterium tuberculosis differ from other bacteria causing infection?", "positive_doc_idx": 16358, "negative_doc_idx": 12964, "iteration": 19}
+{"query": "On what basis do experts evaluate the effectiveness of treatments for tuberculosis? Q1: La tuberculose est un maladie contagieuse caused par une bactérie appelée Mycobacterium tuberculosis.", "positive_doc_idx": 16358, "negative_doc_idx": 12964, "iteration": 19}
+{"query": "How does the introduction of the DPNI in France impact the decision-making process regarding maternal intervention during pregnancy?", "positive_doc_idx": 7186, "negative_doc_idx": 4532, "iteration": 22}
+{"query": "What role might the inclusion", "positive_doc_idx": 7186, "negative_doc_idx": 4532, "iteration": 22}
+{"query": "Quelle est la proportion de patients ayant des symptômes associés à une tentative de suicide ?", "positive_doc_idx": 19543, "negative_doc_idx": 2081, "iteration": 24}
+{"query": "Quels sont les facteurs clés qui influence la probabilité d'une tentative de suicide chez les patients admis aux urgences ?", "positive_doc_idx": 19543, "negative_doc_idx": 2081, "iteration": 24}
+{"query": "According to the document, what type of radiography would typically be required for a child with a tuberculin reaction?", "positive_doc_idx": 15337, "negative_doc_idx": 17338, "iteration": 25}
+{"query": "Based on the information given in the document, what is the primary indication for the routine administration of antituberculosis drugs in pediatric tuberculosis? Q1: According to the document, what is the recommended treatment strategy for infants with a history of tuberculous meningitis?", "positive_doc_idx": 15337, "negative_doc_idx": 17338, "iteration": 25}
+{"query": "How does cryptorchidie affect newborns? A: The main effect on newborns is a reduced ability to learn motor skills, including grasping and sitting upright, due to the lack of testicles.", "positive_doc_idx": 20489, "negative_doc_idx": 9779, "iteration": 29}
+{"query": "Which of the following infections can cause pain in the penis? A: Gonorrhea is the most common sexually transmitted infection among young men who have not yet been infected by HIV.", "positive_doc_idx": 20489, "negative_doc_idx": 9779, "iteration": 29}
+{"query": "When is it most likely to occur?", "positive_doc_idx": 5008, "negative_doc_idx": 12252, "iteration": 30}
+{"query": "Can it be caused by any of the diseases mentioned in the first question? Q1: Why does the colique hépatique have a bruit?", "positive_doc_idx": 5008, "negative_doc_idx": 12252, "iteration": 30}
+{"query": "What is the normal range for blood calcium levels according to medical records?", "positive_doc_idx": 3665, "negative_doc_idx": 11894, "iteration": 32}
+{"query": "According to the medical record, what is the standard reference value for serum calcium concentration?", "positive_doc_idx": 3665, "negative_doc_idx": 11894, "iteration": 32}
+{"query": "How should shock be classified according to the quick SOFA score?", "positive_doc_idx": 7892, "negative_doc_idx": 18591, "iteration": 33}
+{"query": "What is the importance of using the quick SOFA score in emergency situations?", "positive_doc_idx": 7892, "negative_doc_idx": 18591, "iteration": 33}
+{"query": "How does the presence of HSV1 affect the course of herpes zoster?", "positive_doc_idx": 2267, "negative_doc_idx": 17455, "iteration": 34}
+{"query": "What is the primary causative factor in cases of respiratory inflammation caused by Herpes simplex virus type 2?", "positive_doc_idx": 2267, "negative_doc_idx": 17455, "iteration": 34}
+{"query": "Quelle est la probabilité de l'arthrose digitale lorsqu'une personne ait subi une ménopause ?", "positive_doc_idx": 18015, "negative_doc_idx": 5410, "iteration": 35}
+{"query": "Que représente l'arthrose trapézométacarpienne dans l'évaluation de l'arthrose digitale ?", "positive_doc_idx": 18015, "negative_doc_idx": 5410, "iteration": 35}
+{"query": "What is the primary purpose of genetic counseling?", "positive_doc_idx": 13074, "negative_doc_idx": 12236, "iteration": 37}
+{"query": "What is the recommended duration of follow-up after breast cancer surgery?", "positive_doc_idx": 13074, "negative_doc_idx": 12236, "iteration": 37}
+{"query": "[What is the most common symptom of osteoarthritis?]", "positive_doc_idx": 3965, "negative_doc_idx": 8123, "iteration": 38}
+{"query": "[What are the main causes of hip fractures?]", "positive_doc_idx": 3965, "negative_doc_idx": 8123, "iteration": 38}
+{"query": "What is the primary purpose of using a Foley catheter during percutaneous nephelometry?", "positive_doc_idx": 689, "negative_doc_idx": 19277, "iteration": 39}
+{"query": "What is the role of the central venous line (CVL) in the management of hemodynamic instability in the perioperative period?", "positive_doc_idx": 689, "negative_doc_idx": 19277, "iteration": 39}
+{"query": "What type of research does the AAP conduct?", "positive_doc_idx": 7216, "negative_doc_idx": 235, "iteration": 40}
+{"query": "Q2. Quelle est la raison pour laquelle ces types d'absences sont observés", "positive_doc_idx": 15498, "negative_doc_idx": 13338, "iteration": 44}
+{"query": "What are the primary causes of oral cancer?", "positive_doc_idx": 1775, "negative_doc_idx": 3224, "iteration": 46}
+{"query": "How does smoking affect the risk of oral cancer?", "positive_doc_idx": 1775, "negative_doc_idx": 3224, "iteration": 46}
+{"query": "Quelles sont les principales différences entre l'approche antalgique et l'approche antagrégerante plaquettaire dans le traitement de la diabète ?", "positive_doc_idx": 3580, "negative_doc_idx": 8147, "iteration": 47}
+{"query": "Comment impactent les traitements antiproliferants de la neuroglia sur le risque de maladies cardiovasculaires chez les patients atteints de diabète ? Answer: Il est important de noter que la prise en charge thérapeutique de la diabète est complexe car elle nécessite une prise", "positive_doc_idx": 3580, "negative_doc_idx": 8147, "iteration": 47}
+{"query": "How often does the immunosuppressive treatment regimen in the study include aspirin?", "positive_doc_idx": 15159, "negative_doc_idx": 8185, "iteration": 49}
+{"query": "What type of food restrictions are mentioned as part of the diet plan in this study?", "positive_doc_idx": 15159, "negative_doc_idx": 8185, "iteration": 49}
+{"query": "Comment la mesure du cortisol peut-elle aider à identifier les causes d'un aménorrhée secondaire ?", "positive_doc_idx": 3208, "negative_doc_idx": 1657, "iteration": 50}
+{"query": "Quels sont les facteurs qui peuvent contribuer à un déficit gonadotrope chez les femmes ayant des aménorrhées secondaires ?", "positive_doc_idx": 3208, "negative_doc_idx": 1657, "iteration": 50}
+{"query": "What is the main topic of the passage?", "positive_doc_idx": 7745, "negative_doc_idx": 5449, "iteration": 51}
+{"query": "Please select the option corresponding to the following context from the four choices given below.", "positive_doc_idx": 7745, "negative_doc_idx": 5449, "iteration": 51}
+{"query": "What is the purpose of performing an anatomopathological examination?", "positive_doc_idx": 70, "negative_doc_idx": 12793, "iteration": 53}
+{"query": "How is the anatomopathological examination performed?", "positive_doc_idx": 70, "negative_doc_idx": 12793, "iteration": 53}
+{"query": "How might changes in diet affect patients with cirrhosis who suffer from gastrointestinal symptoms?", "positive_doc_idx": 13861, "negative_doc_idx": 18211, "iteration": 54}
+{"query": "What role does the use of antiemetics play in managing gastrointestinal symptoms in", "positive_doc_idx": 13861, "negative_doc_idx": 18211, "iteration": 54}
+{"query": "How does the OAP treatment work?", "positive_doc_idx": 9722, "negative_doc_idx": 7133, "iteration": 55}
+{"query": "What are the main symptoms treated with", "positive_doc_idx": 9722, "negative_doc_idx": 7133, "iteration": 55}
+{"query": "Existe-t-il une LOB persistent ou réciproquement dans le temps dans cette interface ?", "positive_doc_idx": 1997, "negative_doc_idx": 10276, "iteration": 56}
+{"query": "Comment est-il possible qu'il existe une LOB persistante tout au long de l'instant présent ?", "positive_doc_idx": 1997, "negative_doc_idx": 10276, "iteration": 56}
+{"query": "Quelle est la quantité moyenne d'effets observés après la prise de médicaments, en considérant les études phares III et IV ?", "positive_doc_idx": 15623, "negative_doc_idx": 16477, "iteration": 57}
+{"query": "Quels sont les caractéristiques pharmacocinétiques du médicament, comme sa biodisponibilité oral, interaction avec les aliments, fixation protéique, métabolisme hépatique et mode de traitement ? Answer: Une comparaison entre différentes études comparatives Randomisées de Phase", "positive_doc_idx": 15623, "negative_doc_idx": 16477, "iteration": 57}
+{"query": "Pour quel type de microorganisme le document mentionne-t-il une autre antibiodeutrique ?", "positive_doc_idx": 16640, "negative_doc_idx": 2625, "iteration": 58}
+{"query": "Quels sont les facteurs importants à considérer lors de la selection d'une antibiodeutrique pour un patient ayant une neutropénie prévue ?", "positive_doc_idx": 16640, "negative_doc_idx": 2625, "iteration": 58}
+{"query": "What is the primary cause of bacterial meningitis?", "positive_doc_idx": 2226, "negative_doc_idx": 7707, "iteration": 59}
+{"query": "Which antibiotic is commonly used for treating urinary tract infections?", "positive_doc_idx": 2226, "negative_doc_idx": 7707, "iteration": 59}
+{"query": "How does the size of the cysto-ocysts in cystoisosporosis relate to the severity of the disease? Please provide relevant scientific evidence.", "positive_doc_idx": 13737, "negative_doc_idx": 19125, "iteration": 61}
+{"query": "According to the document, what percentage of patients infected with cystoisosporosis have symptoms related to the disease? Please use epidemiological data to support this claim.", "positive_doc_idx": 13737, "negative_doc_idx": 19125, "iteration": 61}
+{"query": "[Question 10]", "positive_doc_idx": 12969, "negative_doc_idx": 4288, "iteration": 63}
+{"query": "[Question 11]", "positive_doc_idx": 12969, "negative_doc_idx": 4288, "iteration": 63}
+{"query": "What are the main symptoms of Raynaud's phenomenon according to the document?", "positive_doc_idx": 2377, "negative_doc_idx": 305, "iteration": 64}
+{"query": "What are some common treatments for Raynaud's phenomenon mentioned in the document?", "positive_doc_idx": 2377, "negative_doc_idx": 305, "iteration": 64}
+{"query": "How do HPV viruses transmit between individuals?", "positive_doc_idx": 2400, "negative_doc_idx": 17617, "iteration": 65}
+{"query": "What percentage of people globally have HPV infections?", "positive_doc_idx": 2400, "negative_doc_idx": 17617, "iteration": 65}
+{"query": "Quelle est la proportion moyenne de fer dans l'hématologie humaine ?", "positive_doc_idx": 4340, "negative_doc_idx": 11436, "iteration": 66}
+{"query": "Quelle est la principale source de fer dans l'hématologie humaine ?", "positive_doc_idx": 4340, "negative_doc_idx": 11436, "iteration": 66}
+{"query": "How often is the document discussing a patient's mobility limitations, and what do you think is most significant regarding these limitations?", "positive_doc_idx": 9338, "negative_doc_idx": 5169, "iteration": 67}
+{"query": "What aspect of the patient's physical condition does the document seem to highlight the most concerning issues?", "positive_doc_idx": 9338, "negative_doc_idx": 5169, "iteration": 67}
+{"query": "Comment se décompose-t-on l'affection de la tumeur du rein selon les données fournis ?", "positive_doc_idx": 20043, "negative_doc_idx": 17332, "iteration": 68}
+{"query": "Comment déterminerons-nous si la tumeur du rein nécessite un traitement préventif ? Q1: La tumeur du rein est une tumeur rare (0,1 à 0,2% de la population).", "positive_doc_idx": 20043, "negative_doc_idx": 17332, "iteration": 68}
+{"query": "Why is it important to discuss treatment options with the patient? A2: It's important to discuss treatment options because it helps determine the best course of action.", "positive_doc_idx": 3394, "negative_doc_idx": 4400, "iteration": 69}
+{"query": "How does the administration of Carbimazole compare to Methimazole? A3: Carbimazole is often recommended over methimazole due to its better safety profile and fewer side effects. However, the choice between the", "positive_doc_idx": 3394, "negative_doc_idx": 4400, "iteration": 69}
+{"query": "Pourquoi les crises d'Erysipeloid sont-elles paroxystiques ?", "positive_doc_idx": 6901, "negative_doc_idx": 11235, "iteration": 71}
+{"query": "Comment peut-on identifier l'echinocole chez un patient atteint d'Erysipolie ?", "positive_doc_idx": 6901, "negative_doc_idx": 11235, "iteration": 71}
+{"query": "Quels sont les facteurs d'risque associés aux accidents vasculaires liés aux diabéties ?", "positive_doc_idx": 16008, "negative_doc_idx": 8228, "iteration": 72}
+{"query": "Comment affecte-t-on l'accident vasculaire cérébral après l'utilisation d'une statine ?", "positive_doc_idx": 16008, "negative_doc_idx": 8228, "iteration": 72}
+{"query": "Quelle est la cause principale de la rhumatisme ?", "positive_doc_idx": 17877, "negative_doc_idx": 1180, "iteration": 76}
+{"query": "Comment diagnostiquer le décompte cardiaque ?", "positive_doc_idx": 17877, "negative_doc_idx": 1180, "iteration": 76}
+{"query": "How many days after receiving the PSL will the product be released into circulation?", "positive_doc_idx": 4852, "negative_doc_idx": 14083, "iteration": 77}
+{"query": "What is the procedure for evaluating the condition of the patient before starting a transfusion? Q1: What are the requirements for the product used in the delivery process?", "positive_doc_idx": 4852, "negative_doc_idx": 14083, "iteration": 77}
+{"query": "What is the main purpose of using ERG for the examination of macular lesions?", "positive_doc_idx": 11948, "negative_doc_idx": 1307, "iteration": 78}
+{"query": "What type of imaging is utilized in the ERG procedure for diagnosing macular disorders?", "positive_doc_idx": 11948, "negative_doc_idx": 1307, "iteration": 78}
+{"query": "Is the indication for the inhaler variable?", "positive_doc_idx": 7757, "negative_doc_idx": 5324, "iteration": 80}
+{"query": "How does the ventilatory intervention work in the absence of severe dyspnea?", "positive_doc_idx": 7757, "negative_doc_idx": 5324, "iteration": 80}
+{"query": "How often do women with appendicitis experience symptoms related to pelvic organs?", "positive_doc_idx": 5216, "negative_doc_idx": 3542, "iteration": 82}
+{"query": "What are some common complications associated with appendicitis in pregnant women?", "positive_doc_idx": 5216, "negative_doc_idx": 3542, "iteration": 82}
+{"query": "Pourquoi Pierre refuse de partager le secret avec sa fille?", "positive_doc_idx": 7457, "negative_doc_idx": 7304, "iteration": 84}
+{"query": "Dans quel contexte Pierre pourrait être suspect de hasard?", "positive_doc_idx": 7457, "negative_doc_idx": 7304, "iteration": 84}
+{"query": "Comment les thérapies à médiation corporelle (ou psychocorporelles) sont-elles adaptées à des situations de douleur chronique ?", "positive_doc_idx": 10756, "negative_doc_idx": 9129, "iteration": 85}
+{"query": "À quel niveau de motivation et de capacité de verbalisation et d'introspection pourrait-on associer les thérapies psychothérapies ?", "positive_doc_idx": 10756, "negative_doc_idx": 9129, "iteration": 85}
+{"query": "According to the document, what is considered a strong suspicion of endocarditis when treating patients suspected of having a milk protein allergy?", "positive_doc_idx": 16692, "negative_doc_idx": 13096, "iteration": 86}
+{"query": "Based on the document, what are the signs or symptoms that would be considered indicative of gastroenteritis if occurring", "positive_doc_idx": 16692, "negative_doc_idx": 13096, "iteration": 86}
+{"query": "[question]", "positive_doc_idx": 1253, "negative_doc_idx": 3552, "iteration": 88}
+{"query": "[question]", "positive_doc_idx": 1253, "negative_doc_idx": 3552, "iteration": 88}
+{"query": "According to the document, which imaging modality is preferred for detecting aortic dissection when it occurs during", "positive_doc_idx": 10278, "negative_doc_idx": 14299, "iteration": 89}
+{"query": "Which stage of a schizogonial parasite occurs when it undergoes asexual reproduction?", "positive_doc_idx": 14288, "negative_doc_idx": 55, "iteration": 91}
+{"query": "What does otomycose refer to in the context of parasitic infections?", "positive_doc_idx": 14288, "negative_doc_idx": 55, "iteration": 91}
+{"query": "Is there a link between high blood pressure levels during sleep and poor physical health outcomes?", "positive_doc_idx": 4083, "negative_doc_idx": 9840, "iteration": 93}
+{"query": "Could chronic fatigue contribute to an increased risk of cardiovascular diseases? Q1", "positive_doc_idx": 4083, "negative_doc_idx": 9840, "iteration": 93}
+{"query": "What are the common symptoms of parasomnias?", "positive_doc_idx": 10688, "negative_doc_idx": 13185, "iteration": 94}
+{"query": "Which factors can trigger parasomnias?", "positive_doc_idx": 10688, "negative_doc_idx": 13185, "iteration": 94}
+{"query": "According to the table, what is the diagnostic criterion for having \"GNRP pauci-immunes\" based on the given information?", "positive_doc_idx": 9861, "negative_doc_idx": 13306, "iteration": 96}
+{"query": "What is the role of ANCA-pyperinocytes in the context of chronic renal failure?", "positive_doc_idx": 9861, "negative_doc_idx": 13306, "iteration": 96}
+{"query": "What are the potential risks of using digital prosthetics for long-term wear?", "positive_doc_idx": 9401, "negative_doc_idx": 6887, "iteration": 97}
+{"query": "How does the use of digital prosthetics impact the quality of life for individuals with long-term disabilities? Answer: Using digital prosthetics for long-term wear can cause significant pain, discomfort, and physical strain on the wearer's joints and muscles. Additionally, prolonged wear can result in decreased mobility, increased pressure on affected areas, and potential complications such as infections and reduced sensation. These issues can significantly affect the overall quality of life for individuals with long-term disabilities, including their ability to perform daily activities and maintain independence. It is essential to", "positive_doc_idx": 9401, "negative_doc_idx": 6887, "iteration": 97}
+{"query": "What are some potential causes of akinesia and", "positive_doc_idx": 10559, "negative_doc_idx": 15236, "iteration": 98}
+{"query": "What is the most probable cause of elevated blood pressure readings during a urinalysis", "positive_doc_idx": 16750, "negative_doc_idx": 15505, "iteration": 99}
+{"query": "Which of the following is not related to the progression of chronic kidney disease? A2: The progression of chronic kidney disease occurs due to the accumulation of waste products such as urea and creatinine in the blood.", "positive_doc_idx": 10171, "negative_doc_idx": 7361, "iteration": 101}
+{"query": "In addition to the standard treatment options, what additional treatment could be recommended for patients undergoing surgery?", "positive_doc_idx": 1514, "negative_doc_idx": 8023, "iteration": 102}
+{"query": "How does the presence of diarrhea affect the diagnosis of gastrointestinal disorders?", "positive_doc_idx": 14923, "negative_doc_idx": 13580, "iteration": 103}
+{"query": "Can you provide examples of how diarrhea can impact treatment planning?", "positive_doc_idx": 14923, "negative_doc_idx": 13580, "iteration": 103}
+{"query": "Is it true that children with autism spectrum disorder (ASD) may benefit from early intervention programs?", "positive_doc_idx": 15222, "negative_doc_idx": 1645, "iteration": 106}
+{"query": "According to the document, what percentage of all handicaps falls under the category of neuro-sensory disabilities?", "positive_doc_idx": 15222, "negative_doc_idx": 1645, "iteration": 106}
+{"query": "Describe the psychological condition associated with agitation in delirious individuals.", "positive_doc_idx": 19511, "negative_doc_idx": 10397, "iteration": 108}
+{"query": "Explain how you would diagnose agitation in a patient experiencing delirious episodes. Q1: Identify the main symptom of agitation in delirious individuals.", "positive_doc_idx": 19511, "negative_doc_idx": 10397, "iteration": 108}
+{"query": "What is the primary role of lipopeptide antibiotics in treating mycobacteriosis?", "positive_doc_idx": 15879, "negative_doc_idx": 20537, "iteration": 111}
+{"query": "How does oxazolidinone class antibiotics primarily target the pathogen during M. tuberculosis treatment?", "positive_doc_idx": 15879, "negative_doc_idx": 20537, "iteration": 111}
+{"query": "On what basis did the child's fever persist?", "positive_doc_idx": 2538, "negative_doc_idx": 9362, "iteration": 112}
+{"query": "When were signs observed consistent with a streptococcus infection?", "positive_doc_idx": 2538, "negative_doc_idx": 9362, "iteration": 112}
+{"query": "What are some common causes of paralytic facial neuropathy, and how do they differ from each other", "positive_doc_idx": 10476, "negative_doc_idx": 17699, "iteration": 113}
+{"query": "How might dermatomes be classified based on their anatomical position within the body, and why are these classifications significant?", "positive_doc_idx": 7577, "negative_doc_idx": 12551, "iteration": 114}
+{"query": "What is the significance of the \"determination\" stage in genetic testing for cystic fibrosis, and how does this relate to understanding the inheritance pattern? Answer: In the determination stage, mutations in genes associated with cystic fibrosis lead to the expression of specific traits or characteristics in individuals. These changes in gene expression result in different phenotypes when passed down through generations. Understanding the inheritance patterns of diseases like cystic fibrosis helps in identifying", "positive_doc_idx": 7577, "negative_doc_idx": 12551, "iteration": 114}
+{"query": "Quelles sont les caractéristiques des différentes formes de douleur rachidiennes chez les enfants et les adultes?", "positive_doc_idx": 13594, "negative_doc_idx": 13356, "iteration": 115}
+{"query": "Comment se traitent les douleurs rachidiennes chez les enfants et les adultes ?", "positive_doc_idx": 13594, "negative_doc_idx": 13356, "iteration": 115}
+{"query": "What is the most common cause of cerebral hemorrhage in adults?", "positive_doc_idx": 13624, "negative_doc_idx": 2040, "iteration": 116}
+{"query": "How does anemia affect the blood flow to the brain?", "positive_doc_idx": 13624, "negative_doc_idx": 2040, "iteration": 116}
+{"query": "Comment les chercheurs peuvent-ils identifier les anomalies cytologiques dans la tumeur du col de l'utérus ?", "positive_doc_idx": 193, "negative_doc_idx": 11526, "iteration": 118}
+{"query": "According to the given document, what are some symptoms commonly associated with substance dependence? A: Common symptoms include a strong desire for or inability to control the use of the substance, difficulty in managing one's consumption of the substance, and withdrawal symptoms when the person stops using the substance.", "positive_doc_idx": 17636, "negative_doc_idx": 17895, "iteration": 119}
+{"query": "Based on the given text, which type of substance would likely lead to more severe consequences compared to alcohol? A: Coc", "positive_doc_idx": 17636, "negative_doc_idx": 17895, "iteration": 119}
+{"query": "Quel est le but de cette régulation ?", "positive_doc_idx": 7190, "negative_doc_idx": 8943, "iteration": 120}
+{"query": "Qui est responsable de l", "positive_doc_idx": 7190, "negative_doc_idx": 8943, "iteration": 120}
+{"query": "According to the text, what are some possible causes for laryngeal immobility?", "positive_doc_idx": 12742, "negative_doc_idx": 11014, "iteration": 121}
+{"query": "In the text, there are mentions of various conditions that can lead to dysphonia, including:", "positive_doc_idx": 12742, "negative_doc_idx": 11014, "iteration": 121}
+{"query": "According to the document, what is the prevalence rate of anemia among adults aged 18 years old and over?", "positive_doc_idx": 4182, "negative_doc_idx": 20390, "iteration": 122}
+{"query": "What is the primary cause of maternal death during pregnancy?", "positive_doc_idx": 19395, "negative_doc_idx": 18493, "iteration": 123}
+{"query": "Under what circumstances should an induced abortion be performed immediately after delivery?", "positive_doc_idx": 19395, "negative_doc_idx": 18493, "iteration": 123}
+{"query": "Why do we need to wash our hands before meals?", "positive_doc_idx": 4446, "negative_doc_idx": 15128, "iteration": 124}
+{"query": "Which disease causes high blood pressure?", "positive_doc_idx": 4446, "negative_doc_idx": 15128, "iteration": 124}
+{"query": "How does the diagnosis of surdité affect the assessment of the patient's ability to communicate through auditory channels?", "positive_doc_idx": 12422, "negative_doc_idx": 10726, "iteration": 125}
+{"query": "What factors might influence the duration and rate of progressions of a surdité without progressing to the stage of paraly", "positive_doc_idx": 12422, "negative_doc_idx": 10726, "iteration": 125}
+{"query": "According to the information provided, what might cause the patient's somnolence, vertiges, and nystagmus?", "positive_doc_idx": 2683, "negative_doc_idx": 15411, "iteration": 127}
+{"query": "Which medication has been prescribed to treat the patient's hypophosphatasemia?", "positive_doc_idx": 2683, "negative_doc_idx": 15411, "iteration": 127}
+{"query": "Quelle est la forme de symptomatique principale de l'épidémie de pancoas-tobias ?", "positive_doc_idx": 11467, "negative_doc_idx": 7347, "iteration": 128}
+{"query": "Donnez-moi les principales manifestations physiologiques de l'hernie de la chaîne thoracique (calcifiée).", "positive_doc_idx": 11467, "negative_doc_idx": 7347, "iteration": 128}
+{"query": "4", "positive_doc_idx": 4136, "negative_doc_idx": 15517, "iteration": 130}
+{"query": "2", "positive_doc_idx": 4136, "negative_doc_idx": 15517, "iteration": 130}
+{"query": "What is the main function of the lobe of the frontal lobe?", "positive_doc_idx": 18962, "negative_doc_idx": 841, "iteration": 133}
+{"query": "How do you classify tumors based on their growth rate?", "positive_doc_idx": 18962, "negative_doc_idx": 841, "iteration": 133}
+{"query": "À quelle proportion de la population française est-il particulièrement sensible aux infections par l'hépatite H ?", "positive_doc_idx": 2259, "negative_doc_idx": 16579, "iteration": 137}
+{"query": "Dans quelles situations spécifiques peut-on", "positive_doc_idx": 2259, "negative_doc_idx": 16579, "iteration": 137}
+{"query": "What are the different types of contraceptive methods available?", "positive_doc_idx": 16062, "negative_doc_idx": 3458, "iteration": 138}
+{"query": "How do hormones affect the body during the use of contraceptive methods?", "positive_doc_idx": 16062, "negative_doc_idx": 3458, "iteration": 138}
+{"query": "Quelle mesure est la plus probable d'être utilisée pour identifier les fibromes dans la phase initiale de la tumeur ovale?", "positive_doc_idx": 20182, "negative_doc_idx": 17634, "iteration": 140}
+{"query": "Comment comprend-on le terme \"fibrosose\" lorsqu'on parle de tumeurs ovaries liquides?", "positive_doc_idx": 20182, "negative_doc_idx": 17634, "iteration": 140}
+{"query": "How has the mortality rate for newborns aged under 2 years been defined according to the HAS in 2023?", "positive_doc_idx": 19414, "negative_doc_idx": 8794, "iteration": 141}
+{"query": "According to the document, what percentage of babies under 2 years old die suddenly?", "positive_doc_idx": 19414, "negative_doc_idx": 8794, "iteration": 141}
+{"query": "What is the role of massagers in this treatment plan? A: Massagers are used to provide support and relaxation, especially for patients who have difficulty moving their limbs due to muscle weakness.", "positive_doc_idx": 9139, "negative_doc_idx": 14771, "iteration": 142}
+{"query": "How does the document suggest assessing the patient's contractures? A: The therapist assesses the degree of joint stiffness using the Mills test or the Wartenberg test.", "positive_doc_idx": 9139, "negative_doc_idx": 14771, "iteration": 142}
+{"query": "Could the clinical presentation of urinary calculi be improved using the AINS therapy?", "positive_doc_idx": 19999, "negative_doc_idx": 12418, "iteration": 143}
+{"query": "How does the choice of treatment regimen affect the likelihood of successfully managing urinary calculi?", "positive_doc_idx": 19999, "negative_doc_idx": 12418, "iteration": 143}
+{"query": "How does the passage describe the impact of aging on health outcomes?", "positive_doc_idx": 10650, "negative_doc_idx": 5958, "iteration": 144}
+{"query": "What factors might contribute to the increased risk of falling among individuals aged over 65? Q1: Le problème de la sécurité publique est considérablement affecté par les problèmes de santé. Quelles sont-elles ?", "positive_doc_idx": 10650, "negative_doc_idx": 5958, "iteration": 144}
+{"query": "How long does it take for the bicarbonate of sodium isotonic solution to reach full saturation in the body?", "positive_doc_idx": 8465, "negative_doc_idx": 11152, "iteration": 145}
+{"query": "Should I use both salbutamol and bicarbonate of sodium isotonique simultaneously for hyperkalemia management?", "positive_doc_idx": 8465, "negative_doc_idx": 11152, "iteration": 145}
+{"query": "How long does it take to see a significant improvement after the initial 3 months of treatment for PR (Polyarthritic Rhumatoid Arthritis)?", "positive_doc_idx": 18212, "negative_doc_idx": 332, "iteration": 146}
+{"query": "What are the potential factors contributing to poor outcomes in patients with PR (Polyarthritic Rhumatoid Arthritis)? To answer these questions, refer to the provided document. The first two questions are related but distinct from the third,", "positive_doc_idx": 18212, "negative_doc_idx": 332, "iteration": 146}
+{"query": "Comment procéder lorsque le patient présente des signes d'incertitude ou de désaccord avec son traitement initial ?", "positive_doc_idx": 7908, "negative_doc_idx": 13317, "iteration": 147}
+{"query": "[What is the recommended dosage of methotrexate when used for chemotherapy?]", "positive_doc_idx": 15600, "negative_doc_idx": 16083, "iteration": 148}
+{"query": "[How does the administration of methotrexate affect the kidney function of the patient?]", "positive_doc_idx": 15600, "negative_doc_idx": 16083, "iteration": 148}
+{"query": "Quelles sont les principales causes de l'anxiété et du dépression selon le sujet \"Urgenturie\" ?", "positive_doc_idx": 9641, "negative_doc_idx": 7261, "iteration": 149}
+{"query": "Quelle est la différence entre la Vascule et la Vessie dans le contexte de la médecine ?", "positive_doc_idx": 9641, "negative_doc_idx": 7261, "iteration": 149}
+{"query": "Quelle est la manière dont le scanner cérébral peut être utilisé pour explorer les causes de l'hydrocéphalie ?", "positive_doc_idx": 11264, "negative_doc_idx": 13942, "iteration": 151}
+{"query": "Quelle est la durée moyenne que le patient devrait attendre entre l'injection d'un tomodensitométrie et son examen final ?", "positive_doc_idx": 11264, "negative_doc_idx": 13942, "iteration": 151}
+{"query": "What is the most common type of arthritis among older adults according to the passage?", "positive_doc_idx": 3953, "negative_doc_idx": 6310, "iteration": 153}
+{"query": "How do you quantify the severity of pain associated with osteoarthritis in elderly individuals?", "positive_doc_idx": 3953, "negative_doc_idx": 6310, "iteration": 153}
+{"query": "In which organs do patients typically receive autologous transplants in transplantation medicine?", "positive_doc_idx": 6066, "negative_doc_idx": 6276, "iteration": 154}
+{"query": "How is the process of obtaining a blood sample during a transplant determined? Q1: When does the term \"anti-CD3\" refer to in relation to antibodies?", "positive_doc_idx": 6066, "negative_doc_idx": 6276, "iteration": 154}
+{"query": "How does the FSH level during the follicular phase correlate with ovarian reserve status?", "positive_doc_idx": 16085, "negative_doc_idx": 3361, "iteration": 159}
+{"query": "What are the potential side effects of long-term use of progestational hormones? To ensure accurate answers based on the given document, I need to identify specific information within the context provided. Let me determine which parts of the document could potentially contain relevant details for these questions:", "positive_doc_idx": 16085, "negative_doc_idx": 3361, "iteration": 159}
+{"query": "Quelle est la signification de la symbolise \"drapeaux rouges\" dans le tableau 64.3 ?", "positive_doc_idx": 15381, "negative_doc_idx": 15686, "iteration": 160}
+{"query": "Comment le tableau 64.3.5 représente les symptômes du syndrome de l'hypoxie respiratoire ?", "positive_doc_idx": 15381, "negative_doc_idx": 15686, "iteration": 160}
+{"query": "Quelle est la principale raison pour laquelle la plupart des patients portent une peau étrangère ?", "positive_doc_idx": 1683, "negative_doc_idx": 8273, "iteration": 161}
+{"query": "When should an imaging procedure like echography or radiography be performed before a baby's first year?", "positive_doc_idx": 13130, "negative_doc_idx": 16113, "iteration": 162}
+{"query": "How long should a patient wait before undergoing an imaging procedure like echography or radiography after they have developed an abnormality or risk factor mentioned in their medical history?", "positive_doc_idx": 13130, "negative_doc_idx": 16113, "iteration": 162}
+{"query": "Comment identifier un événement grave lié à une douleur ulcéreuse ?", "positive_doc_idx": 4971, "negative_doc_idx": 4888, "iteration": 163}
+{"query": "Comment identifier la majorité des complications liées à l'ulcère ?", "positive_doc_idx": 4971, "negative_doc_idx": 4888, "iteration": 163}
+{"query": "[What is the most likely cause of dyspnée in this patient with asthma? ]", "positive_doc_idx": 8132, "negative_doc_idx": 3881, "iteration": 164}
+{"query": "[How does the presence of mucus in the bronchi relate to the diagnosis of asthmatic exacerbation? ]", "positive_doc_idx": 8132, "negative_doc_idx": 3881, "iteration": 164}
+{"query": "Comment se comportent les idées suicidaires et les impulsions ?", "positive_doc_idx": 19533, "negative_doc_idx": 20264, "iteration": 165}
+{"query": "Quelles sont les principales causes de crise suicidaire dans les enfants et les adultes ?", "positive_doc_idx": 19533, "negative_doc_idx": 20264, "iteration": 165}
+{"query": "Comment le régime d'exclusion d'un enfant ayant un diabète de type 2 pourrait-il aider à maintenir sa santé physique ?", "positive_doc_idx": 14762, "negative_doc_idx": 14507, "iteration": 166}
+{"query": "Quelle est la recommandation nutritionnelle pour un enfant atteint d'hypertension artérielle systémique ?", "positive_doc_idx": 14762, "negative_doc_idx": 14507, "iteration": 166}
+{"query": "Which of the following drugs would NOT be recommended for treating nephrotic syndrome associated with a history of Alport's syndrome?", "positive_doc_idx": 10006, "negative_doc_idx": 18632, "iteration": 167}
+{"query": "What complications could occur if a patient experiences an ischemic event while undergoing PCI?", "positive_doc_idx": 10006, "negative_doc_idx": 18632, "iteration": 167}
+{"query": "Quelles sont les principales causes de l'ischémie intestinale chronique, selon les informations fournies ?", "positive_doc_idx": 6808, "negative_doc_idx": 20496, "iteration": 168}
+{"query": "Pour quelle raison, selon le document, les examens de biologie sont-ils nécessaire lorsqu'on examine une tumeur du pancréas ?", "positive_doc_idx": 5146, "negative_doc_idx": 7859, "iteration": 169}
+{"query": "Comment identifier les indicateurs d'inflammation en présence d'une tumeur du pancréas, selon le document ?", "positive_doc_idx": 5146, "negative_doc_idx": 7859, "iteration": 169}
+{"query": "Pourquoi est-il possible que la compression du vagin puisse causer des symptômes urinaires comme le dysurie ?", "positive_doc_idx": 20481, "negative_doc_idx": 19326, "iteration": 173}
+{"query": "Quels sont les différents types de prolapsus observés lors d'un examen clínique ?", "positive_doc_idx": 20481, "negative_doc_idx": 19326, "iteration": 173}
+{"query": "What are the common symptoms associated with chronic cutaneous lupus?", "positive_doc_idx": 2339, "negative_doc_idx": 1954, "iteration": 175}
+{"query": "What are the potential complications associated with transplants for patients with cutaneous lupus? Q1: How does hydroxychloroquine treatment work for lupus erythematosus?", "positive_doc_idx": 2339, "negative_doc_idx": 1954, "iteration": 175}
+{"query": "Is dysphagia considered a symptom of the disease described in the text?", "positive_doc_idx": 18651, "negative_doc_idx": 9457, "iteration": 176}
+{"query": "What are some potential causes of dysphagia mentioned in the text?", "positive_doc_idx": 18651, "negative_doc_idx": 9457, "iteration": 176}
+{"query": "How does the duration of immunity for the vaccinated individuals differ among the types of vaccines mentioned in the document? A2: The duration of immunity for the vaccinated individuals varies among the types of vaccines mentioned in the document. For example, the vaccine attenuation (T-146-1) has a shorter duration than the live attenuated (v", "positive_doc_idx": 16180, "negative_doc_idx": 14344, "iteration": 178}
+{"query": "What is the most likely cause of the patient's symptoms?", "positive_doc_idx": 14156, "negative_doc_idx": 10561, "iteration": 179}
+{"query": "Which of the following parasites is most closely associated with the patient's symptoms?", "positive_doc_idx": 14156, "negative_doc_idx": 10561, "iteration": 179}
+{"query": "How does the presence of personal limitations affect the functioning of the healthcare team during a critical time for the patient's well-being?", "positive_doc_idx": 2992, "negative_doc_idx": 7501, "iteration": 180}
+{"query": "In what way might the presence of personal limitations impact communication between healthcare professionals and the patient in this challenging environment?", "positive_doc_idx": 2992, "negative_doc_idx": 7501, "iteration": 180}
+{"query": "[What is the most common cause of intoxication among adults who attempt suicide?]", "positive_doc_idx": 8831, "negative_doc_idx": 18882, "iteration": 181}
+{"query": "[What are some common substances that can be responsible for causing intoxication? ]", "positive_doc_idx": 8831, "negative_doc_idx": 18882, "iteration": 181}
+{"query": "What is the cause of dyspnea based on the information given?", "positive_doc_idx": 17005, "negative_doc_idx": 14490, "iteration": 182}
+{"query": "What is the most common symptom of dyspnea according to the information given?", "positive_doc_idx": 17005, "negative_doc_idx": 14490, "iteration": 182}
+{"query": "Quels sont les symptômes de la résignation de l'anévrisme chez les HSA anévrismales ?", "positive_doc_idx": 11401, "negative_doc_idx": 13380, "iteration": 184}
+{"query": "Quel est le rôle du resaignement de l'anévrisme dans les H", "positive_doc_idx": 11401, "negative_doc_idx": 13380, "iteration": 184}
+{"query": "Quelle est la meilleure méthode d'identification pour déterminer si l'ansée digestive présente un obstacle mécanique?", "positive_doc_idx": 5269, "negative_doc_idx": 10807, "iteration": 185}
+{"query": "Quelle est la différence entre une jonction entre des anses digestives dilatées et des anses digestives plates ?", "positive_doc_idx": 5269, "negative_doc_idx": 10807, "iteration": 185}
+{"query": "Quelle est la proportion moyenne de l'obstruction dentaires dans une population moyenne ?", "positive_doc_idx": 1776, "negative_doc_idx": 6146, "iteration": 189}
+{"query": "Quel est le taux d'obstruction dentaire chez les personnes qui font régulièrement du tabac ?", "positive_doc_idx": 1776, "negative_doc_idx": 6146, "iteration": 189}
+{"query": "What is the most common cause of torsion of the testis in males?", "positive_doc_idx": 20493, "negative_doc_idx": 14484, "iteration": 190}
+{"query": "How does the", "positive_doc_idx": 20493, "negative_doc_idx": 14484, "iteration": 190}
+{"query": "Comment la physiothérapie a-t-elle été utilisée dans l'évaluation des patients ayant l'arthrite ?", "positive_doc_idx": 17996, "negative_doc_idx": 4293, "iteration": 191}
+{"query": "Quels sont les différents types de traitement auxquels peuvent être associées les patients atteints de l'arthrite ?", "positive_doc_idx": 17996, "negative_doc_idx": 4293, "iteration": 191}
+{"query": "What is the primary cause of acute dystonia?", "positive_doc_idx": 3978, "negative_doc_idx": 945, "iteration": 192}
+{"query": "How might the use of non-pharmacological interventions influence treatment outcomes for individuals with anxiety disorders?", "positive_doc_idx": 3978, "negative_doc_idx": 945, "iteration": 192}
+{"query": "What are the different types of sédation mentioned in the document?", "positive_doc_idx": 3054, "negative_doc_idx": 7362, "iteration": 194}
+{"query": "How does the document define \"sédation proportionnée\" according to its definition?", "positive_doc_idx": 3054, "negative_doc_idx": 7362, "iteration": 194}
+{"query": "Comment suggère-t-il la progression de la PC ?", "positive_doc_idx": 5045, "negative_doc_idx": 16330, "iteration": 195}
+{"query": "What is the characteristic finding on wet mount microscopy in a patient with Gardnerella vaginalis infection?", "positive_doc_idx": 16654, "negative_doc_idx": 4473, "iteration": 198}
+{"query": "Which organ is typically affected by blunt trauma resulting in gross hematuria?", "positive_doc_idx": 16654, "negative_doc_idx": 4473, "iteration": 198}
+{"query": "Comment se fait-il que l'on detecte immédiatement le syndrome d'Arnold-Chiari après une opération de ponction ?", "positive_doc_idx": 11137, "negative_doc_idx": 16637, "iteration": 199}
+{"query": "Donnez-moi les symptômes clés associés à cette maladie cardiovasculaire ? Q1: Quelles sont les principales causes de la spondylodisc", "positive_doc_idx": 11137, "negative_doc_idx": 16637, "iteration": 199}
+{"query": "What is the typical treatment for acute nephritis caused by antihypertensive drugs?", "positive_doc_idx": 9783, "negative_doc_idx": 19232, "iteration": 200}
+{"query": "How would you categorize a case of microscopic hematuria based on its size? Q2: What is the typical treatment for acute nephritis caused by antihyp", "positive_doc_idx": 9783, "negative_doc_idx": 19232, "iteration": 200}
+{"query": "Quelle est la cause principale des symptômes associés à la psammoma body chez l'enfant vulnérable?", "positive_doc_idx": 14632, "negative_doc_idx": 17648, "iteration": 201}
+{"query": "Comment peut", "positive_doc_idx": 14632, "negative_doc_idx": 17648, "iteration": 201}
+{"query": "How does the dosage of thyroid hormone affect bone density changes in hyperthyroid patients?", "positive_doc_idx": 3267, "negative_doc_idx": 17234, "iteration": 207}
+{"query": "Can hyperthyroidism lead to increased bone density changes despite low levels of thyroid hormone?", "positive_doc_idx": 3267, "negative_doc_idx": 17234, "iteration": 207}
+{"query": "Is this book written by Jane Austen?", "positive_doc_idx": 11093, "negative_doc_idx": 20422, "iteration": 209}
+{"query": "Did you eat breakfast yesterday?", "positive_doc_idx": 11093, "negative_doc_idx": 20422, "iteration": 209}
+{"query": "Dans quelle mesure la", "positive_doc_idx": 17485, "negative_doc_idx": 12452, "iteration": 210}
+{"query": "What is a potential risk factor for bronchitis or asthma exacerbation in infants?", "positive_doc_idx": 1176, "negative_doc_idx": 20232, "iteration": 211}
+{"query": "How does dyspnea typically progress in children with bronchitis? Q1: Some common respiratory signs that may suggest a child has an allergic reaction include changes in breathing rate, difficulty breathing, and wheezing. Q2: Potential risk factors for exacerbating allergies in infants include family history of allergies, exposure to allergens, and environmental triggers", "positive_doc_idx": 1176, "negative_doc_idx": 20232, "iteration": 211}
+{"query": "Comment peut-on mesurer la qualité de vie en milieu urbain ?", "positive_doc_idx": 7454, "negative_doc_idx": 2961, "iteration": 212}
+{"query": "Qu'est-ce que la biomédecine ? Pourquoi est-elle importante ?", "positive_doc_idx": 7454, "negative_doc_idx": 2961, "iteration": 212}
+{"query": "Quelle est l'étendue moyenne de la main gauche ?", "positive_doc_idx": 14538, "negative_doc_idx": 5451, "iteration": 213}
+{"query": "Comment est-il possible que le humain ne rencontre jamais des problèmes de croissance ?", "positive_doc_idx": 14538, "negative_doc_idx": 5451, "iteration": 213}
+{"query": "What are some effective communication strategies that can improve patient engagement during conversations regarding health-related topics?", "positive_doc_idx": 18544, "negative_doc_idx": 5900, "iteration": 216}
+{"query": "How can we facilitate a constructive dialogue between patients and healthcare providers to enhance patient care and satisfaction? Q1: Ensure confidentiality and respect for privacy during the interview process.", "positive_doc_idx": 18544, "negative_doc_idx": 5900, "iteration": 216}
+{"query": "Comment peut-on identifier une hyperlymphocytose majeure sous la forme d'une lymphoplasie mélangee (LMP) chez un patient souffrant d'une infection BDMARD?", "positive_doc_idx": 4689, "negative_doc_idx": 7608, "iteration": 218}
+{"query": "Quels sont les critères généraux d'identification d'une anémie associée à une hyperlymphocytose majeure chez un patient souffrant d'une infection BDMARD?", "positive_doc_idx": 4689, "negative_doc_idx": 7608, "iteration": 218}
+{"query": "How does the treatment of chronic pain differ from acute pain, and what are some common side effects or risks associated with both types of pain?", "positive_doc_idx": 12496, "negative_doc_idx": 18740, "iteration": 223}
+{"query": "In what ways might a chronic condition such as fibromyalgia impact daily functioning, and what are potential long-term health consequences?", "positive_doc_idx": 12496, "negative_doc_idx": 18740, "iteration": 223}
+{"query": "Comment fonctionne la formation des anticorps immunitaires ?", "positive_doc_idx": 9674, "negative_doc_idx": 718, "iteration": 224}
+{"query": "Quelle est la signification particulière de l'ADH dans le système immunitaire ?", "positive_doc_idx": 9674, "negative_doc_idx": 718, "iteration": 224}
+{"query": "Quels sont les avantages de la prise de cocaïne ?", "positive_doc_idx": 18544, "negative_doc_idx": 1607, "iteration": 225}
+{"query": "Comment se passe la discussion entre un communicateur et un patient ayant pris de la cocaïne ?", "positive_doc_idx": 18544, "negative_doc_idx": 1607, "iteration": 225}
+{"query": "What type of asthma could this young baker have?", "positive_doc_idx": 7540, "negative_doc_idx": 19892, "iteration": 226}
+{"query": "Based on the symptoms described, what might be the cause of his asthmatic attack?", "positive_doc_idx": 7540, "negative_doc_idx": 19892, "iteration": 226}
+{"query": "What is the main reason for the decline in book purchases caused by the photocopiling practice?", "positive_doc_idx": 4306, "negative_doc_idx": 2953, "iteration": 229}
+{"query": "How do radiographic findings contribute to the diagnosis of osteomyelitis in children?", "positive_doc_idx": 5755, "negative_doc_idx": 6579, "iteration": 230}
+{"query": "Quelle est l'importance du traitement du dyscalculie dans l'évaluation et l'interprétation de l'historique de l'enfant?", "positive_doc_idx": 17582, "negative_doc_idx": 4049, "iteration": 235}
+{"query": "Comment peut-on identifier les tics motrices dans un enfant atteint de dyscalculie?", "positive_doc_idx": 17582, "negative_doc_idx": 4049, "iteration": 235}
+{"query": "According to the information provided, what conditions could lead to the presence of multiple symptoms related to the menstrual cycle, such as painful vaginal bleeding, urinary tract infection, or pelvic inflammatory disease?", "positive_doc_idx": 7253, "negative_doc_idx": 2071, "iteration": 238}
+{"query": "Based on the details provided, how does increased systolic blood pressure affect the heart?", "positive_doc_idx": 7253, "negative_doc_idx": 2071, "iteration": 238}
+{"query": "When does surgical intervention become necessary for testes that have not descended?", "positive_doc_idx": 3823, "negative_doc_idx": 4580, "iteration": 239}
+{"query": "Is it common for individuals with renal osteodystrophy to experience osteopenia and subperiosteal", "positive_doc_idx": 3823, "negative_doc_idx": 4580, "iteration": 239}
+{"query": "Compléter le tableau ci-dessous en utilisant les informations fournis dans l'article suivant :", "positive_doc_idx": 16142, "negative_doc_idx": 3805, "iteration": 240}
+{"query": "What is the most common cause of anemia among adults?", "positive_doc_idx": 4445, "negative_doc_idx": 12735, "iteration": 241}
+{"query": "Which of the following is NOT mentioned as an early sign of anemia?", "positive_doc_idx": 4445, "negative_doc_idx": 12735, "iteration": 241}
+{"query": "Qu'est-ce qui a un impact significatif sur la mortalité totale mondiale ?", "positive_doc_idx": 13733, "negative_doc_idx": 19245, "iteration": 242}
+{"query": "Quelle proportion de personnes est-elle morte dans les pays industrialisés ?", "positive_doc_idx": 13733, "negative_doc_idx": 19245, "iteration": 242}
+{"query": "Comment l'administration du Saccharose affecte-t-il la glycémie ?", "positive_doc_idx": 16034, "negative_doc_idx": 20173, "iteration": 243}
+{"query": "Quels sont les effets sur la glycémie lors d'une ingestion de saccharose ?", "positive_doc_idx": 16034, "negative_doc_idx": 20173, "iteration": 243}
+{"query": "How does the kératoplasty transfixiante procedure differ from other graft types in terms of its success rate? A: The kératoplasty transfixiante procedure differs from other graft types in terms of its success rate because it is considered one of the most successful methods among all graft types, achieving up to 7", "positive_doc_idx": 12141, "negative_doc_idx": 7119, "iteration": 244}
+{"query": "Which two types of bacteria commonly cause rhinosinusitis in children?", "positive_doc_idx": 14900, "negative_doc_idx": 3003, "iteration": 247}
+{"query": "What are the different risk factors associated with suicide in children, adolescents, and adults?", "positive_doc_idx": 1657, "negative_doc_idx": 10928, "iteration": 248}
+{"query": "How are gastroenteritis cases categorized and treated? Q1: Explain the primary methods of diagnosing digestive disorders based on the text.", "positive_doc_idx": 1657, "negative_doc_idx": 10928, "iteration": 248}
+{"query": "How is the coma classified based on the given text?", "positive_doc_idx": 8213, "negative_doc_idx": 5717, "iteration": 252}
+{"query": "Which of the following statements is true regarding the different types of coma mentioned in the given text?", "positive_doc_idx": 8213, "negative_doc_idx": 5717, "iteration": 252}
+{"query": "[Question related to the provided text but not mentioned in the original document.] Answer: [Provide the relevant information based on the text or additional context].", "positive_doc_idx": 486, "negative_doc_idx": 11738, "iteration": 253}
+{"query": "[Question related to the provided text but not mentioned in the original document.] Answer: [Provide the relevant information based on the text or additional context]. Q6: [Question related to the provided text but not mentioned in the original document.] Answer: [Provide the relevant information based on the text or additional context]. Q7: [Question related to the provided text but not mentioned in the original document.] Answer: [Provide the relevant information based on the text or additional context]. Q8: [Question related to the provided", "positive_doc_idx": 486, "negative_doc_idx": 11738, "iteration": 253}
+{"query": "Lequel des éléments suivants est correctement mentionné dans le document ?", "positive_doc_idx": 517, "negative_doc_idx": 5709, "iteration": 254}
+{"query": "What is the appropriate dose of mefloquine for pregnant women?", "positive_doc_idx": 13794, "negative_doc_idx": 17238, "iteration": 255}
+{"query": "What precautions should be taken when using quinine in infants under one year old?", "positive_doc_idx": 13794, "negative_doc_idx": 17238, "iteration": 255}
+{"query": "According to the information provided in the document, what is the recommended daily protein intake for infants aged between 4 months and 1 year?", "positive_doc_idx": 14689, "negative_doc_idx": 11863, "iteration": 256}
+{"query": "How many grams of fat should children consume per day if they have been diagnosed with a fatty liver disease?", "positive_doc_idx": 14689, "negative_doc_idx": 11863, "iteration": 256}
+{"query": "What are the symptoms of masses in the mediastinum?", "positive_doc_idx": 14811, "negative_doc_idx": 16509, "iteration": 257}
+{"query": "What are the typical signs of adénopathies superficial?", "positive_doc_idx": 14811, "negative_doc_idx": 16509, "iteration": 257}
+{"query": "Quelle est la taille moyenne de l'expérimentation pour une biopsy de la région du visage?", "positive_doc_idx": 2408, "negative_doc_idx": 2647, "iteration": 260}
+{"query": "Quelle est la proportion le plus élevée de patients atteints de tumeur cutanée, épithéliale et mélanique dans un groupe de patients ?", "positive_doc_idx": 2408, "negative_doc_idx": 2647, "iteration": 260}
+{"query": "Describe the typical clinical presentation of an exanthème maculo-papuleux (EPP) and what", "positive_doc_idx": 2152, "negative_doc_idx": 4135, "iteration": 261}
+{"query": "How does the sleep pattern change with age?", "positive_doc_idx": 10655, "negative_doc_idx": 12481, "iteration": 262}
+{"query": "How does increased screen time affect nighttime sleep patterns?", "positive_doc_idx": 10655, "negative_doc_idx": 12481, "iteration": 262}
+{"query": "Quelle est la raison principale pour la fièvre chez un enfant ?", "positive_doc_idx": 14867, "negative_doc_idx": 16565, "iteration": 263}
+{"query": "Comment identifier les situations d'urgence chez un bébé ?", "positive_doc_idx": 14867, "negative_doc_idx": 16565, "iteration": 263}
+{"query": "Quelle est la responsabilité administrative dans le cas d'un CHU responsable ?", "positive_doc_idx": 7487, "negative_doc_idx": 13559, "iteration": 265}
+{"query": "Quelles sont les principales motivations pour mettre en", "positive_doc_idx": 7487, "negative_doc_idx": 13559, "iteration": 265}
+{"query": "How does the Anofel association classify parasitic infections?", "positive_doc_idx": 13631, "negative_doc_idx": 3115, "iteration": 266}
+{"query": "What are some common symptoms associated with parasitic infections?", "positive_doc_idx": 13631, "negative_doc_idx": 3115, "iteration": 266}
+{"query": "When does the growth hormone secretion decrease after exposure to cocaine?", "positive_doc_idx": 12265, "negative_doc_idx": 5001, "iteration": 267}
+{"query": "What causes the formation of a neovascularization irritable (RIV) blockage in the eye?", "positive_doc_idx": 12265, "negative_doc_idx": 5001, "iteration": 267}
+{"query": "What is the main principle behind electrical stimulation?", "positive_doc_idx": 2797, "negative_doc_idx": 3054, "iteration": 268}
+{"query": "How does electromagnetic therapy work?", "positive_doc_idx": 2797, "negative_doc_idx": 3054, "iteration": 268}
+{"query": "La diminution de la vitesse de marche est un élément de fragilité de la personne âgée.", "positive_doc_idx": 4263, "negative_doc_idx": 18231, "iteration": 269}
+{"query": "La presbytécouie est une situation dont la définition se limite au vieillissement physiologique. Q1: La sarcopénie peut résulter du vieillissement physiologique.", "positive_doc_idx": 4263, "negative_doc_idx": 18231, "iteration": 269}
+{"query": "Which group of animals are more susceptible to T. cruzi infection?", "positive_doc_idx": 13858, "negative_doc_idx": 1685, "iteration": 271}
+{"query": "What are some common symptoms experienced by people who contract T. cruzi?", "positive_doc_idx": 13858, "negative_doc_idx": 1685, "iteration": 271}
+{"query": "Analysez la pathogène du maladie de Crohn, en utilisant le diagnostic d'IAIIB et des méthodes de recherche pour obtenir des résultats précis.", "positive_doc_idx": 5070, "negative_doc_idx": 15800, "iteration": 273}
+{"query": "Expliquez les facteurs d'infection causant la hyperthyroïdie, en particulier celle liée à la malattie de Graves.", "positive_doc_idx": 5070, "negative_doc_idx": 15800, "iteration": 273}
+{"query": "Le syndrome pelvirachidien correspond à quel phénomène central ?", "positive_doc_idx": 18227, "negative_doc_idx": 12044, "iteration": 274}
+{"query": "Quels sont les zones géographiques dans lesquelles les enthèses peuvent se produire ?", "positive_doc_idx": 18227, "negative_doc_idx": 12044, "iteration": 274}
+{"query": "How do environmental factors contribute to the development of dermatitis contact among adults?", "positive_doc_idx": 7410, "negative_doc_idx": 14061, "iteration": 275}
+{"query": "Which of the following is NOT a common factor contributing to the development of dermatitis contact among adults?", "positive_doc_idx": 7410, "negative_doc_idx": 14061, "iteration": 275}
+{"query": "How does the \"crash\" that can occur during cocaine withdrawal differ from other forms of withdrawal symptoms?", "positive_doc_idx": 860, "negative_doc_idx": 19955, "iteration": 276}
+{"query": "Can you explain the relationship between the crash and post-intoxication depression mentioned in the text regarding the crash?", "positive_doc_idx": 860, "negative_doc_idx": 19955, "iteration": 276}
+{"query": "[Question 2] - Comment identifier les onde J d'Osborn sur un examen électronique ?", "positive_doc_idx": 8954, "negative_doc_idx": 10124, "iteration": 277}
+{"query": "[Question 3] - Pourquoi est-ce qu'une fois la température corporelle atteinte, il n'est plus nécessaire de mettre en place de la circulation extracorporelle ? Q", "positive_doc_idx": 8954, "negative_doc_idx": 10124, "iteration": 277}
+{"query": "Which conditions require urgent medical attention?", "positive_doc_idx": 7049, "negative_doc_idx": 12327, "iteration": 280}
+{"query": "What is the recommended frequency of prenatal care visits?", "positive_doc_idx": 7049, "negative_doc_idx": 12327, "iteration": 280}
+{"query": "Explain how endoscopic sphincterotomy contributes to gastrointestinal bleeding.", "positive_doc_idx": 5157, "negative_doc_idx": 12125, "iteration": 281}
+{"query": "Describe how laparoscopy aids in diagnosing and managing gastrointestinal bleeding.", "positive_doc_idx": 5157, "negative_doc_idx": 12125, "iteration": 281}
+{"query": "What is the most common cause of death in children under five years old?", "positive_doc_idx": 19537, "negative_doc_idx": 2783, "iteration": 282}
+{"query": "How does the prevalence of obesity vary between different age groups?", "positive_doc_idx": 19537, "negative_doc_idx": 2783, "iteration": 282}
+{"query": "What factors contribute to increased risk of developing a stroke among patients with diabetes?", "positive_doc_idx": 20245, "negative_doc_idx": 1630, "iteration": 283}
+{"query": "What steps should I take if I suspect kidney failure? Answering these questions will help me gauge your comprehension of the content within the provided document. Please feel free to provide any additional details or context needed for better understanding!", "positive_doc_idx": 20245, "negative_doc_idx": 1630, "iteration": 283}
+{"query": "What does the figure 17.1 represent in relation to Toxocara canis?", "positive_doc_idx": 13894, "negative_doc_idx": 15914, "iteration": 284}
+{"query": "In what environment do cats typically live?", "positive_doc_idx": 13894, "negative_doc_idx": 15914, "iteration": 284}
+{"query": "Quel type de situation peut-il y avoir dans cette situation ?", "positive_doc_idx": 8951, "negative_doc_idx": 7063, "iteration": 285}
+{"query": "Quels informations complémentaires pourraient-on obtenir sur cet homme après sa consultation ?", "positive_doc_idx": 8951, "negative_doc_idx": 7063, "iteration": 285}
+{"query": "In what context might you find information on the use of caffeine in coffee?", "positive_doc_idx": 17266, "negative_doc_idx": 10106, "iteration": 287}
+{"query": "Can you provide examples of common mental health issues among adults aged 65+?", "positive_doc_idx": 17266, "negative_doc_idx": 10106, "iteration": 287}
+{"query": "How does chronic physical activity impact the rate of bone loss among women?", "positive_doc_idx": 3931, "negative_doc_idx": 253, "iteration": 290}
+{"query": "What are the recommended precautions for this patient during chemotherapy?", "positive_doc_idx": 4233, "negative_doc_idx": 12458, "iteration": 291}
+{"query": "How does this patient's need for assistance differ from other patients in terms of their autonomy?", "positive_doc_idx": 4233, "negative_doc_idx": 12458, "iteration": 291}
+{"query": "Dans quelle mesure est-elle courante chez les adultes ?", "positive_doc_idx": 18308, "negative_doc_idx": 11605, "iteration": 292}
+{"query": "Comment est-elle traitée dans le cadre de la prise en charge des patients ?", "positive_doc_idx": 18308, "negative_doc_idx": 11605, "iteration": 292}
+{"query": "How many species of Echinococcus parasites are known in humans?", "positive_doc_idx": 14294, "negative_doc_idx": 614, "iteration": 293}
+{"query": "Which parasitic infections are most commonly associated with Fasciola", "positive_doc_idx": 14294, "negative_doc_idx": 614, "iteration": 293}
+{"query": "What are the potential consequences of consuming excessive iodine in individuals with iodine deficiency?", "positive_doc_idx": 18866, "negative_doc_idx": 14066, "iteration": 294}
+{"query": "How might a child's behavior manifest if they experience feelings of anxiety and panic attacks? Please explain the process involved in determining their level of anxiety and how it may affect their decision-making processes.", "positive_doc_idx": 18866, "negative_doc_idx": 14066, "iteration": 294}
+{"query": "What are some common causes of chronic pain?", "positive_doc_idx": 9486, "negative_doc_idx": 3774, "iteration": 295}
+{"query": "How does prolonged immobilization affect joint function in individuals with arthritis?", "positive_doc_idx": 9486, "negative_doc_idx": 3774, "iteration": 295}
+{"query": "Dans quelle région du monde, le taux d'infection avec l'aphthysie est-il le plus élevé?", "positive_doc_idx": 5631, "negative_doc_idx": 20254, "iteration": 296}
+{"query": "Quelles sont les principales causes de l'hémophagocytose liées aux hématomonades ?", "positive_doc_idx": 5631, "negative_doc_idx": 20254, "iteration": 296}
+{"query": "How often should I visit a laboratory to test for resistant bacteria like enterococcus faecium?", "positive_doc_idx": 16727, "negative_doc_idx": 20749, "iteration": 300}
+{"query": "Can you tell me more about the importance of taking antibiotics according to the treatment protocol? Answer: If you're diagnosed with a bacteriophage resistance (F-SDD187-1), it's crucial to consult a doctor who will recommend appropriate antibiotics based on your specific case. Resistance testing is necessary to ensure effective treatment. It's also important to follow up regularly with a laboratory to monitor bacterial growth and respond quickly to any changes", "positive_doc_idx": 16727, "negative_doc_idx": 20749, "iteration": 300}
+{"query": "What are the symptoms of goitre nodular hyperthyroidism (HHT)?", "positive_doc_idx": 3368, "negative_doc_idx": 4798, "iteration": 302}
+{"query": "How does TSH level affect the severity of goitre nodular hyperthyroidism (HHT)?", "positive_doc_idx": 3368, "negative_doc_idx": 4798, "iteration": 302}
+{"query": "What is the most common complication associated with fractures in children under 1 year old?", "positive_doc_idx": 19739, "negative_doc_idx": 5009, "iteration": 303}
+{"query": "How does the use of ice packs affect the recovery time after a fracture?", "positive_doc_idx": 19739, "negative_doc_idx": 5009, "iteration": 303}
+{"query": "Comment sert-il à la réparation du globe vésical et de la douleur ?", "positive_doc_idx": 20817, "negative_doc_idx": 20464, "iteration": 305}
+{"query": "What is the most common cause of adénopathie superficielle in infants and young children?", "positive_doc_idx": 14410, "negative_doc_idx": 2237, "iteration": 306}
+{"query": "Which imaging studies are essential for diagnosing adénopathies in infants and young children?", "positive_doc_idx": 14410, "negative_doc_idx": 2237, "iteration": 306}
+{"query": "Quels sont les effets sur la santé mentale et physique, notamment l'hypertension artérielle et l'obésité, chez celui qui a une diminution des niveaux de testosterone ?", "positive_doc_idx": 20152, "negative_doc_idx": 19466, "iteration": 310}
+{"query": "Comment affecte-t-il la qualité de vie extérieure et la dégénérescence des tissus musculaires, surtout dans le cas d'un manque de muscle ? Q1: [question]", "positive_doc_idx": 20152, "negative_doc_idx": 19466, "iteration": 310}
+{"query": "How does the document describe the initial signs of a newborn's breathing difficulties, such as cyanosis and hypoxia?", "positive_doc_idx": 19016, "negative_doc_idx": 18163, "iteration": 311}
+{"query": "According to the document, what is the most common reason for the absence of a heartbeat during a newborn's first breath?", "positive_doc_idx": 19016, "negative_doc_idx": 18163, "iteration": 311}
+{"query": "Comment fonctionne la ferritine dans la circulation sanguine ?", "positive_doc_idx": 4943, "negative_doc_idx": 2027, "iteration": 313}
+{"query": "Quelle est la valeur limite pour le coefficient de saturation de la transferrine ?", "positive_doc_idx": 4943, "negative_doc_idx": 2027, "iteration": 313}
+{"query": "Quelle est la nature générale des opioïdes forts utilisés pour traiter les symptômes d'une douleur aiguë post-opératoire chez la personne âgée?", "positive_doc_idx": 2763, "negative_doc_idx": 16533, "iteration": 314}
+{"query": "Quels sont les principaux facteurs qui rendent les opioïdes forts une option recommandée pour ce type de", "positive_doc_idx": 2763, "negative_doc_idx": 16533, "iteration": 314}
+{"query": "What is the significance of the radon measurement in the context of public health risk assessment?", "positive_doc_idx": 5201, "negative_doc_idx": 11924, "iteration": 316}
+{"query": "Can you provide data on the average exposure level to radiation for different sectors of the French population? Let's break down each question:", "positive_doc_idx": 5201, "negative_doc_idx": 11924, "iteration": 316}
+{"query": "According to the document, what are some common symptoms associated with post-traumatic stress disorder (PTSD)?", "positive_doc_idx": 2670, "negative_doc_idx": 19095, "iteration": 320}
+{"query": "How might the document describe the emotional distress experienced by individuals with post-traumatic stress disorder (PTSD)?", "positive_doc_idx": 2670, "negative_doc_idx": 19095, "iteration": 320}
+{"query": "Can you provide information on the treatment options available for sarcoidosis?", "positive_doc_idx": 18314, "negative_doc_idx": 12343, "iteration": 322}
+{"query": "What is the typical duration of symptoms after sarcoidosis affects an individual?", "positive_doc_idx": 18314, "negative_doc_idx": 12343, "iteration": 322}
+{"query": "How does the team plan to address the emotional and psychological impacts of the patient’s situation using different approaches?", "positive_doc_idx": 3062, "negative_doc_idx": 13874, "iteration": 323}
+{"query": "What strategies will the team use to assess the effectiveness of their proposed interventions? Based on the provided document, Q1: The primary goal of the analysis conducted by", "positive_doc_idx": 3062, "negative_doc_idx": 13874, "iteration": 323}
+{"query": "What mechanism does the diuretic thiazide work?", "positive_doc_idx": 15934, "negative_doc_idx": 6291, "iteration": 325}
+{"query": "Why do some drugs act on the system of renin-angiotensin system?", "positive_doc_idx": 15934, "negative_doc_idx": 6291, "iteration": 325}
+{"query": "Les examens complémentaires nécessaires pour aider à comprendre le processus de Raynaud sont :", "positive_doc_idx": 2528, "negative_doc_idx": 9692, "iteration": 326}
+{"query": "Ce qui est le plus probable d'être causé par l'administration d'un médicament ?", "positive_doc_idx": 2528, "negative_doc_idx": 9692, "iteration": 326}
+{"query": "Comment est-il possible de déterminer si un patient est souffrant d'un PNO?", "positive_doc_idx": 17253, "negative_doc_idx": 1236, "iteration": 327}
+{"query": "Quelle est la durée moyenne de la reprise chez un patient souffrant d'un PNO ?", "positive_doc_idx": 17253, "negative_doc_idx": 1236, "iteration": 327}
+{"query": "What is the expected outcome after surgery for a patient diagnosed with aortic stenosis?", "positive_doc_idx": 12344, "negative_doc_idx": 5054, "iteration": 328}
+{"query": "How does hyperactivity affect motor skills, orientation, spatial-temporal and visual-motor coordination?", "positive_doc_idx": 14555, "negative_doc_idx": 20007, "iteration": 330}
+{"query": "Which of the five axes of health care assessment during the 9th year of life is primarily concerned with language acquisition?", "positive_doc_idx": 14555, "negative_doc_idx": 20007, "iteration": 330}
+{"query": "Quelle proportion des patients adulte est-elle entre 65% et 25%?", "positive_doc_idx": 17498, "negative_doc_idx": 7837, "iteration": 331}
+{"query": "Quels sont les principales causes des troubles du suivi psychiatrique?", "positive_doc_idx": 17498, "negative_doc_idx": 7837, "iteration": 331}
+{"query": "What is the primary cause of conjunctivitis in children under the age of five according to the study mentioned in the document?", "positive_doc_idx": 12053, "negative_doc_idx": 18691, "iteration": 332}
+{"query": "Based on the information provided in the document, what is the most common form of childhood conjunctivitis related to allergies?", "positive_doc_idx": 12053, "negative_doc_idx": 18691, "iteration": 332}
+{"query": "Which anticonvulsants are effective for neuropathic pain? A: Méthysergide, Indomethacin, and Lamotrigine are effective for neuropathic pain.", "positive_doc_idx": 12513, "negative_doc_idx": 16479, "iteration": 333}
+{"query": "How do you treat necrotizing fascitis? A: In case of a complication like necrotizing fascitis", "positive_doc_idx": 12513, "negative_doc_idx": 16479, "iteration": 333}
+{"query": "Quelle est la majorité des professions qui exercent des responsabilités de réparation aux bâtiments ?", "positive_doc_idx": 6543, "negative_doc_idx": 19813, "iteration": 334}
+{"query": "Quel est le rôle des amines aromatiques dans l'industrie chimique ?", "positive_doc_idx": 6543, "negative_doc_idx": 19813, "iteration": 334}
+{"query": "Quels étaient les objectifs initiaux de cette démarche?", "positive_doc_idx": 15747, "negative_doc_idx": 12163, "iteration": 335}
+{"query": "Quelles sont les principales contributions du projet à l'évolution du système de gestion d'urgence actuel?", "positive_doc_idx": 15747, "negative_doc_idx": 12163, "iteration": 335}
+{"query": "How can I improve my endurance? A1: Exercise regularly.", "positive_doc_idx": 4085, "negative_doc_idx": 9340, "iteration": 336}
+{"query": "How can I improve my endurance? A2: Eat a balanced diet rich in carbohydrates and proteins.", "positive_doc_idx": 4085, "negative_doc_idx": 9340, "iteration": 336}
+{"query": "What is the most common cause of chronic obstructive pulmonary disease (COPD)?", "positive_doc_idx": 7275, "negative_doc_idx": 14782, "iteration": 338}
+{"query": "In which condition would a person's condition be considered severe if they experience frequent respiratory infections over a prolonged period?", "positive_doc_idx": 7275, "negative_doc_idx": 14782, "iteration": 338}
+{"query": "In addition to caries, what other conditions might occur if untreated carious tooth decay persists?", "positive_doc_idx": 1745, "negative_doc_idx": 12991, "iteration": 339}
+{"query": "Can untreated carious tooth decay lead to the formation of deep periodontal pockets?", "positive_doc_idx": 1745, "negative_doc_idx": 12991, "iteration": 339}
+{"query": "What tests are typically done during first aid when dealing with an anginal pain episode in adults?", "positive_doc_idx": 12653, "negative_doc_idx": 2674, "iteration": 340}
+{"query": "How does the Neutrophilia index work in diagnosing anginal pain in adults?", "positive_doc_idx": 12653, "negative_doc_idx": 2674, "iteration": 340}
+{"query": "What is the recommended dose of metoprolol tartrate for hypertensive patients with pre-existing heart failure?", "positive_doc_idx": 10442, "negative_doc_idx": 3246, "iteration": 341}
+{"query": "How", "positive_doc_idx": 10442, "negative_doc_idx": 3246, "iteration": 341}
+{"query": "Comment déterminer si une personne a obtenu l'obésité ?", "positive_doc_idx": 1255, "negative_doc_idx": 9400, "iteration": 342}
+{"query": "Quand devrait-on commencer la diversification alimentaire entre les 4 et 6 mois ?", "positive_doc_idx": 14699, "negative_doc_idx": 20163, "iteration": 343}
+{"query": "Quels sont les types de légumes que l'on peut introduire entre les 4 et 6 mois ?", "positive_doc_idx": 14699, "negative_doc_idx": 20163, "iteration": 343}
+{"query": "How does the concept of prevention differ between primary, secondary, and tertiary stages according to the given document?", "positive_doc_idx": 17294, "negative_doc_idx": 13869, "iteration": 345}
+{"query": "Besides the symptoms mentioned in the document, what other physical signs or symptoms might one observe when dealing with environmental stress", "positive_doc_idx": 17294, "negative_doc_idx": 13869, "iteration": 345}
+{"query": "What is the primary cause of glomérulopathy?", "positive_doc_idx": 9868, "negative_doc_idx": 3992, "iteration": 346}
+{"query": "Which clinical presentations do typically include glomérulopathy?", "positive_doc_idx": 9868, "negative_doc_idx": 3992, "iteration": 346}
+{"query": "What is the most common cause of nocturia in adults?", "positive_doc_idx": 20408, "negative_doc_idx": 14978, "iteration": 347}
+{"query": "What is the diagnostic criterion for diagnosing urinary incontinence in elderly people? Answer: Nocturnal enuresis is considered a diagnostic criterion for urinary incontinence in elderly people. It refers to the involuntary release of urine during sleep or rest. Symptoms may include frequent urination, difficulty holding back urine, urgency, and the need to go to the bathroom more frequently than usual. Treatment options often include lifestyle changes, such as diet modifications, exercise", "positive_doc_idx": 20408, "negative_doc_idx": 14978, "iteration": 347}
+{"query": "In what way does pseudolymphocytosis differ from lymphocytosis?", "positive_doc_idx": 6137, "negative_doc_idx": 2805, "iteration": 351}
+{"query": "What is the difference between pseudolymphocytosis and lymphocytosis? Answer: Pseudolymphocytosis refers to the presence of abnormal lymphocytes without evidence of leukocyte proliferation. It differs from lymphocytosis in terms of the absence of evidence of increased numbers of white blood cells and the absence of signs of cellular infiltration. These characteristics allow for the distinction between the two conditions. Additionally, while both pseudolymphocytosis and lymphocytosis can occur independently, they are distinct", "positive_doc_idx": 6137, "negative_doc_idx": 2805, "iteration": 351}
+{"query": "Comment envisagez-vous d'intervenir dans cette situation ?", "positive_doc_idx": 12232, "negative_doc_idx": 8311, "iteration": 354}
+{"query": "Quelle est votre recommandation sur ce point ?", "positive_doc_idx": 12232, "negative_doc_idx": 8311, "iteration": 354}
+{"query": "What are the two types of myelofibrosis?", "positive_doc_idx": 4371, "negative_doc_idx": 1452, "iteration": 356}
+{"query": "How does chronic myeloid leukemia affect bone marrow function?", "positive_doc_idx": 4371, "negative_doc_idx": 1452, "iteration": 356}
+{"query": "What does the term 'cTNM' stand for in the context of cancer diagnosis and treatment planning?", "positive_doc_idx": 1435, "negative_doc_idx": 6536, "iteration": 359}
+{"query": "[What is the recommended duration for a follow-up assessment after smoking cessation counseling?]", "positive_doc_idx": 16888, "negative_doc_idx": 13049, "iteration": 360}
+{"query": "[In addition to the initial risk assessment, what additional information might be considered during the follow-up process regarding the cessation of smoking?] Question 1:", "positive_doc_idx": 16888, "negative_doc_idx": 13049, "iteration": 360}
+{"query": "How might a hyperdense systolic hyperintensity indicate ischemic injury to the brain tissue?", "positive_doc_idx": 10876, "negative_doc_idx": 8952, "iteration": 362}
+{"query": "What does the ADC value associated with this event indicate regarding the likelihood of a diagnosis?", "positive_doc_idx": 10876, "negative_doc_idx": 8952, "iteration": 362}
+{"query": "What is the most common cause of meningitis among French adults without evidence of invasive meningococcal infection according to the CNR data from 2020?", "positive_doc_idx": 16259, "negative_doc_idx": 16302, "iteration": 364}
+{"query": "How often does the prevalence of asymptomatic nasopharyngeal colonization differ between individuals based on their age groups?", "positive_doc_idx": 16259, "negative_doc_idx": 16302, "iteration": 364}
+{"query": "How does the DSM-5 classify the symptoms associated with autism spectrum disorders?", "positive_doc_idx": 2707, "negative_doc_idx": 13910, "iteration": 365}
+{"query": "What percentage of people with autism present with difficulties in responding to pain?", "positive_doc_idx": 2707, "negative_doc_idx": 13910, "iteration": 365}
+{"query": "Dans quelle partie du corps peut-on lire une déclaration d'infection ?", "positive_doc_idx": 5913, "negative_doc_idx": 17874, "iteration": 366}
+{"query": "Comment fonctionnent les artères bronchiques ?", "positive_doc_idx": 5913, "negative_doc_idx": 17874, "iteration": 366}
+{"query": "Quelles sont les principales causes de douleurs indiquées dans la rubrique \"Douleurs induites par les soins\" ?", "positive_doc_idx": 2623, "negative_doc_idx": 10745, "iteration": 367}
+{"query": "Which imaging study would be most useful for diagnosing a displaced scaphoid fracture in children? A2: For diagnosing a displaced scaphoid fracture in children, an imaging study like an MRI is most useful because it can clearly visualize all three bones involved and help", "positive_doc_idx": 19746, "negative_doc_idx": 13962, "iteration": 368}
+{"query": "What precautions should be taken when using the inhalation technique for the Myelogram (MEOPA)? Answer: Inhalation techniques", "positive_doc_idx": 14651, "negative_doc_idx": 1387, "iteration": 369}
+{"query": "What are the three", "positive_doc_idx": 5242, "negative_doc_idx": 1020, "iteration": 371}
+{"query": "What are the main symptoms of FOGD (Fond Général d'Ouest)?", "positive_doc_idx": 1140, "negative_doc_idx": 4136, "iteration": 372}
+{"query": "How does the diagnosis of FOGD differ from that of FPGD (", "positive_doc_idx": 1140, "negative_doc_idx": 4136, "iteration": 372}
+{"query": "What are the most frequent causes of death among patients with liver disease, according to their study data?", "positive_doc_idx": 5027, "negative_doc_idx": 14743, "iteration": 374}
+{"query": "In which specific organs do hepatitis viruses primarily cause liver diseases, as mentioned in the document?", "positive_doc_idx": 5027, "negative_doc_idx": 14743, "iteration": 374}
+{"query": "Q1: [Question]", "positive_doc_idx": 849, "negative_doc_idx": 6096, "iteration": 377}
+{"query": "What are some common side effects of corticosteroid medications like prednisone mentioned in the document?", "positive_doc_idx": 18404, "negative_doc_idx": 3858, "iteration": 378}
+{"query": "According to the document, what are the potential complications associated with stopping corticosteroid treatment for prolonged periods?", "positive_doc_idx": 18404, "negative_doc_idx": 3858, "iteration": 378}
+{"query": "What is the primary purpose of the instruction manual for a medical device?", "positive_doc_idx": 7031, "negative_doc_idx": 20049, "iteration": 379}
+{"query": "How does the instruction manual typically organize information related to a medical device?", "positive_doc_idx": 7031, "negative_doc_idx": 20049, "iteration": 379}
+{"query": "Based on the information provided, how would you categorize someone who has been diagnosed with schizophrenia?", "positive_doc_idx": 4018, "negative_doc_idx": 4447, "iteration": 380}
+{"query": "Can you identify any potential negative effects of certain medications mentioned in the document, especially those affecting mood?", "positive_doc_idx": 4018, "negative_doc_idx": 4447, "iteration": 380}
+{"query": "Quelle est la nature de l'inhalation médicale utilisée pendant la prise en charge thérapeutique de l'insuffisance rénale chez les enfants ?", "positive_doc_idx": 14585, "negative_doc_idx": 2876, "iteration": 381}
+{"query": "Çoğu durumda, bir patientin anten de préménopause ve konflikt profesionel olduğu için genellikle olağandır?", "positive_doc_idx": 18022, "negative_doc_idx": 17765, "iteration": 382}
+{"query": "Bu durumda, o anahtar tespitlerinden hangileri belirlenen süreyi belirtir?", "positive_doc_idx": 18022, "negative_doc_idx": 17765, "iteration": 382}
+{"query": "Pour quelles conditions spécifiques peut-on détecter une dilation urétique?", "positive_doc_idx": 5704, "negative_doc_idx": 11845, "iteration": 383}
+{"query": "Quelles sont les principales caractéristiques des patients atteints de pyélonéphrite?", "positive_doc_idx": 5704, "negative_doc_idx": 11845, "iteration": 383}
+{"query": "Comment la dépendance à la nicotine peut-elle être diagnosticée ?", "positive_doc_idx": 6585, "negative_doc_idx": 4550, "iteration": 384}
+{"query": "Quelles sont les principales raisons de la dépendance à la nicotine selon la CDC ?", "positive_doc_idx": 6585, "negative_doc_idx": 4550, "iteration": 384}
+{"query": "What is the recommended dose of metformin daily for a diabetic patient with a blood glucose level of 130 mg/dL?", "positive_doc_idx": 11825, "negative_doc_idx": 18154, "iteration": 385}
+{"query": "Is it advisable to increase the dose of metformin if the patient's weight has increased significantly over time?", "positive_doc_idx": 11825, "negative_doc_idx": 18154, "iteration": 385}
+{"query": "Comment est-il possible que le diagnostic de bursite septique profonde soit incorrect si la fièvre est constante ?", "positive_doc_idx": 13416, "negative_doc_idx": 18838, "iteration": 388}
+{"query": "Comment est-il possible que les radiographies standard et les radiographies IMR soient nécessaires dans les cas de bursites profondes ?", "positive_doc_idx": 13416, "negative_doc_idx": 18838, "iteration": 388}
+{"query": "What is the common name given to lymphomas involving the skin?", "positive_doc_idx": 2430, "negative_doc_idx": 14744, "iteration": 389}
+{"query": "What distinguishes cutaneous cutaneous lymphomas from other types of lymphomas?", "positive_doc_idx": 2430, "negative_doc_idx": 14744, "iteration": 389}
+{"query": "Which medication is commonly prescribed for treating bacterial skin infections caused by Staphylococcus aureus? Answer: Beta-lactam antibiotics are commonly used to treat staphylococcal skin infections.", "positive_doc_idx": 14176, "negative_doc_idx": 16477, "iteration": 391}
+{"query": "Quelle est la nature des actions de santé publique associées à la prévention du risque professionnel ?", "positive_doc_idx": 7388, "negative_doc_idx": 11338, "iteration": 393}
+{"query": "Why was the patient's Glasgow Score reduced to 5 after being transported to the Neurovascular Unit?", "positive_doc_idx": 8211, "negative_doc_idx": 6432, "iteration": 394}
+{"query": "What is the main finding observed in the patient's cerebral angiography?", "positive_doc_idx": 8211, "negative_doc_idx": 6432, "iteration": 394}
+{"query": "Quelle mesure doit-on prendre lors d'un examen clinique pour identifier le prolapsus ?", "positive_doc_idx": 20480, "negative_doc_idx": 9922, "iteration": 395}
+{"query": "Quelles sont les principales causes suspects de l'apparition secondaire d'un prolapsus ? Q1: How do we suggest treating a prolapse? Q2: What measures should we take during a clinical examination to identify a prolapse? Q3: Which primary causes are suspected to trigger secondary prolapse? Q1: What is the recommended duration for assessing bowel movements after experiencing dysuria and dyschezia", "positive_doc_idx": 20480, "negative_doc_idx": 9922, "iteration": 395}
+{"query": "What imaging modalities are recommended for assessing a maxillary sinusitis, and why?", "positive_doc_idx": 5525, "negative_doc_idx": 19392, "iteration": 396}
+{"query": "Can sinusitis be diagnosed solely based on clinical symptoms? Explain your reasoning.", "positive_doc_idx": 5525, "negative_doc_idx": 19392, "iteration": 396}
+{"query": "What is the primary cause of fibromyositis in women?", "positive_doc_idx": 20462, "negative_doc_idx": 19829, "iteration": 397}
+{"query": "How common is fibromyositis in women compared to other gynecological conditions?", "positive_doc_idx": 20462, "negative_doc_idx": 19829, "iteration": 397}
+{"query": "Quelles sont les principales causes de choc cardiogénique après l'infarctus du myocarde (IDM)?", "positive_doc_idx": 929, "negative_doc_idx": 2661, "iteration": 398}
+{"query": "Comment se manifestent les symptômes d'urgenturie ?", "positive_doc_idx": 20550, "negative_doc_idx": 17877, "iteration": 400}
+{"query": "Quelles sont les principaux causes de polyurie nocturne ?", "positive_doc_idx": 20550, "negative_doc_idx": 17877, "iteration": 400}
+{"query": "Quelle est la principale cause de la mort en cas de rupture de la paroi libre du ventricle gauche ?", "positive_doc_idx": 8024, "negative_doc_idx": 13306, "iteration": 401}
+{"query": "Comment est-il diagnolisé et traité lorsqu'une rupture de cette paroi libre est suspectée ?", "positive_doc_idx": 8024, "negative_doc_idx": 13306, "iteration": 401}
+{"query": "[Question] According to the passage, what is the main cause of hemangioma?", "positive_doc_idx": 1963, "negative_doc_idx": 5179, "iteration": 402}
+{"query": "[Question] Based on the information provided in the document, what is one of the key factors contributing to the development of HCM?", "positive_doc_idx": 1963, "negative_doc_idx": 5179, "iteration": 402}
+{"query": "Quelles sont les principales symptômes de l'épilepsie générale de l'enfant ?", "positive_doc_idx": 15218, "negative_doc_idx": 6685, "iteration": 403}
+{"query": "Comment le document explique la nature des crises épileptiques chez les enfants ?", "positive_doc_idx": 15218, "negative_doc_idx": 6685, "iteration": 403}
+{"query": "What is the most common cause of visual disturbances in the context of eye disorders?", "positive_doc_idx": 10242, "negative_doc_idx": 10463, "iteration": 404}
+{"query": "How does the severity of visual disturbances vary among different types of eye disorders?", "positive_doc_idx": 10242, "negative_doc_idx": 10463, "iteration": 404}
+{"query": "What is the temperature range for safe indoor air quality? A: The recommended temperature range for safe indoor air quality is between 20°C and 25°C.", "positive_doc_idx": 12141, "negative_doc_idx": 16874, "iteration": 405}
+{"query": "How does the human body regulate its internal environment? A: The human body regulates its internal environment through a complex system of hormones, enzymes, and cellular processes that work together to maintain homeostasis. These processes ensure that cells receive the right nutrients, oxygen, and waste products while also removing harmful substances like toxins. For example, when it", "positive_doc_idx": 12141, "negative_doc_idx": 16874, "iteration": 405}
+{"query": "How does the presence of a block at the third degree atrioventricular node affect the risk of sudden cardiac death?", "positive_doc_idx": 7921, "negative_doc_idx": 15285, "iteration": 406}
+{"query": "What measures have been taken to manage the patient's respiratory condition according to the information given?", "positive_doc_idx": 8123, "negative_doc_idx": 4616, "iteration": 407}
+{"query": "Comment fonctionne le scanner cervicothoracique?", "positive_doc_idx": 12587, "negative_doc_idx": 20164, "iteration": 408}
+{"query": "What is the most common type of pain associated with rheumatoid arthritis?", "positive_doc_idx": 10729, "negative_doc_idx": 18929, "iteration": 409}
+{"query": "How do chronic kidney diseases affect the respiratory system?", "positive_doc_idx": 10729, "negative_doc_idx": 18929, "iteration": 409}
+{"query": "Quelles sont les principales causes de ces complications ?", "positive_doc_idx": 16327, "negative_doc_idx": 16866, "iteration": 410}
+{"query": "Comment sont traitées les IOAs de différents types ?", "positive_doc_idx": 16327, "negative_doc_idx": 16866, "iteration": 410}
+{"query": "Quelles sont les principales sources d'émission d'aérosols dans les hôpitaux et comment elles peuvent être liées à une mort significative ?", "positive_doc_idx": 16297, "negative_doc_idx": 759, "iteration": 411}
+{"query": "Comment affectent-ils les infections", "positive_doc_idx": 16297, "negative_doc_idx": 759, "iteration": 411}
+{"query": "What are the limitations of a Tom procedure in case of shock or coagulation problems?", "positive_doc_idx": 1594, "negative_doc_idx": 1656, "iteration": 413}
+{"query": "What factors should be considered when choosing between a Tom and other imaging modalities like MRI?", "positive_doc_idx": 1594, "negative_doc_idx": 1656, "iteration": 413}
+{"query": "According to the document, what measures might be taken immediately upon recognizing a child with suspected hypoxic hypoxia?", "positive_doc_idx": 15420, "negative_doc_idx": 9363, "iteration": 414}
+{"query": "Based on the provided information, how could the healthcare team prioritize interventions if a child exhibits signs of impending neurological collapse? Q1: When assessing a child's respiratory health during an acute exacerb", "positive_doc_idx": 15420, "negative_doc_idx": 9363, "iteration": 414}
+{"query": "What does the histoplasmose at H. capsulatum var. duboisii indicate?", "positive_doc_idx": 14120, "negative_doc_idx": 4388, "iteration": 415}
+{"query": "How does the histoplasmose at H. capsulatum var. duboisii compare with other histoplasmoses? Q1: Does the histoplasmose at H. capsulatum var. duboisii simulate tuberculosis?", "positive_doc_idx": 14120, "negative_doc_idx": 4388, "iteration": 415}
+{"query": "Les pathologies les plus courantes liées à un larmoiement chez le nourrisson sont les retinoblastomes et les glaucomes congénitaux.", "positive_doc_idx": 11991, "negative_doc_idx": 1482, "iteration": 416}
+{"query": "Les signes clairs d'un glaucome congénital chez le nourrisson incluent l'absence d'ouverture des yeux, le briserie des paupières, et une hémolyïdie.", "positive_doc_idx": 11991, "negative_doc_idx": 1482, "iteration": 416}
+{"query": "What type of melanoma is diagnosed based on clinical signs?", "positive_doc_idx": 2409, "negative_doc_idx": 12659, "iteration": 418}
+{"query": "Which two types of lesions are considered benign skin tumors?", "positive_doc_idx": 2409, "negative_doc_idx": 12659, "iteration": 418}
+{"query": "Quelle est la nature de l'objectif principalement visé par les activités de rééducation en orthophonie ?", "positive_doc_idx": 9165, "negative_doc_idx": 20422, "iteration": 419}
+{"query": "Dans quelle", "positive_doc_idx": 9165, "negative_doc_idx": 20422, "iteration": 419}
+{"query": "Why might the inhibitory tyrosine kinase inhibitor be initiated in the case of SMI patients according to the document?", "positive_doc_idx": 4490, "negative_doc_idx": 10913, "iteration": 423}
+{"query": "How does the inhibitory tyrosine kinase inhibitor affect the immune system of patients with SMI? Please provide relevant details from the text. Answer these questions using the following format:", "positive_doc_idx": 4490, "negative_doc_idx": 10913, "iteration": 423}
+{"query": "What is the most common cause of urinary retention?", "positive_doc_idx": 20089, "negative_doc_idx": 10437, "iteration": 425}
+{"query": "How often is it recommended to use catheterization for urinary retention?", "positive_doc_idx": 20089, "negative_doc_idx": 10437, "iteration": 425}
+{"query": "Quels fact", "positive_doc_idx": 19455, "negative_doc_idx": 11022, "iteration": 426}
+{"query": "Is there any indication of potential drug abuse among patients taking opioids regularly?", "positive_doc_idx": 16051, "negative_doc_idx": 18445, "iteration": 427}
+{"query": "Are there signs of substance abuse or drug dependence among patients taking opioids frequently?", "positive_doc_idx": 16051, "negative_doc_idx": 18445, "iteration": 427}
+{"query": "How do herpes viruses contribute to retinal inflammation during post-hypertensive retinopathy?", "positive_doc_idx": 12070, "negative_doc_idx": 10854, "iteration": 428}
+{"query": "What are the potential complications of post-operative retinal detachment after hyperopic retinopathy? Q1: Les principales causes d'infections postérieures aux opérations hyperplasées de la cataracte?", "positive_doc_idx": 12070, "negative_doc_idx": 10854, "iteration": 428}
+{"query": "How does the endocarditis infection most commonly occur in older adults with male sex?", "positive_doc_idx": 8700, "negative_doc_idx": 18955, "iteration": 430}
+{"query": "What factors increase the risk of developing endocarditis in older adults with male sex?", "positive_doc_idx": 8700, "negative_doc_idx": 18955, "iteration": 430}
+{"query": "Quand est-ce que la prise en charge hospitalière de ce patient devrait commencer ?", "positive_doc_idx": 19120, "negative_doc_idx": 15743, "iteration": 431}
+{"query": "Comment le patient peut-il être traité immédiatement après son accident ?", "positive_doc_idx": 19120, "negative_doc_idx": 15743, "iteration": 431}
+{"query": "How does the protocol determine if there are antibodies against RH-Kel1 (including those from the mother)?", "positive_doc_idx": 4842, "negative_doc_idx": 7936, "iteration": 432}
+{"query": "Which tests are performed during this protocol to assess the risk of", "positive_doc_idx": 4842, "negative_doc_idx": 7936, "iteration": 432}
+{"query": "What is the recommended duration for corticoïde therapy after removing a primary source of infection in a patient with rheumatic fever?", "positive_doc_idx": 6251, "negative_doc_idx": 620, "iteration": 433}
+{"query": "Which of the following is NOT a typical symptom associated with rheumatic fever: joint pain or swelling, facial paralysis, rash, heart problems?", "positive_doc_idx": 6251, "negative_doc_idx": 620, "iteration": 433}
+{"query": "Quelle est la durée requise d'une surveillance échographique adapté aux diamètres de l'anémie ?", "positive_doc_idx": 6794, "negative_doc_idx": 18379, "iteration": 436}
+{"query": "Comment s'assurerait-il que le chirurgien ne tente pas d'opérer une anévr", "positive_doc_idx": 6794, "negative_doc_idx": 18379, "iteration": 436}
+{"query": "What is the primary cause of glaucoma according to the information provided?", "positive_doc_idx": 12347, "negative_doc_idx": 10281, "iteration": 437}
+{"query": "Which of the following is a symptom of a high-grade tumor mentioned in the document?", "positive_doc_idx": 12347, "negative_doc_idx": 10281, "iteration": 437}
+{"query": "How does the presence of multiple sclerosis affect the quality of life for patients with this condition?", "positive_doc_idx": 11217, "negative_doc_idx": 17900, "iteration": 438}
+{"query": "What is the recommended follow-up period for a patient undergoing chemotherapy for breast cancer?", "positive_doc_idx": 11217, "negative_doc_idx": 17900, "iteration": 438}
+{"query": "How many women out of 1000000 have been found to have anti-HLA antibodies according to the report, and how does this number compare to the prevalence of HLA antibodies globally?", "positive_doc_idx": 15865, "negative_doc_idx": 6300, "iteration": 439}
+{"query": "What is the main cause of death in patients undergoing transfusions?", "positive_doc_idx": 15865, "negative_doc_idx": 6300, "iteration": 439}
+{"query": "Quels sont les facteurs d'incompatibilité possibles entre l'insuline Actrapid® et l'insuline Humalog® ?", "positive_doc_idx": 16023, "negative_doc_idx": 10388, "iteration": 441}
+{"query": "Comment se modifie-t-on l'utilisation de l'insuline NPH dans le traitement du diabète de type 2 ?", "positive_doc_idx": 16023, "negative_doc_idx": 10388, "iteration": 441}
+{"query": "How does the combination of climate change and increased exercise intensity affect the risk of developing hyperthermia among young healthy individuals?", "positive_doc_idx": 8960, "negative_doc_idx": 9430, "iteration": 442}
+{"query": "Which scenarios might require more extensive investigations compared to others during hyperthermic episodes?", "positive_doc_idx": 8960, "negative_doc_idx": 9430, "iteration": 442}
+{"query": "Comment pourrait-il être diagnosticé ?", "positive_doc_idx": 8403, "negative_doc_idx": 15698, "iteration": 445}
+{"query": "Quelle est l'état général du patient ?", "positive_doc_idx": 8403, "negative_doc_idx": 15698, "iteration": 445}
+{"query": "Do Traumatism Center hospitals always provide the same level of care compared to their non-trauma center counterparts?", "positive_doc_idx": 8884, "negative_doc_idx": 18416, "iteration": 446}
+{"query": "How does the Traumatism Center ensure compliance with international standards when providing services to patients with traumatic injuries?", "positive_doc_idx": 8884, "negative_doc_idx": 18416, "iteration": 446}
+{"query": "Quelle est l'artère qui relie le radiateur à la région du bras?", "positive_doc_idx": 13543, "negative_doc_idx": 10823, "iteration": 449}
+{"query": "Comment la frappeuse est-elle classée dans le modèle de CASTAING?", "positive_doc_idx": 13543, "negative_doc_idx": 10823, "iteration": 449}
+{"query": "[What is the primary symptom associated with a luxation of the dental crown?]", "positive_doc_idx": 1938, "negative_doc_idx": 2931, "iteration": 452}
+{"query": "[In what situation would you recommend applying a vernis protector to treat a fracture of the dental root?]", "positive_doc_idx": 1938, "negative_doc_idx": 2931, "iteration": 452}
+{"query": "Which organ is often chosen for liver transplants? A) Heart B) Brain C) Kidney D) Lung E) Spinal Cord Answer: C", "positive_doc_idx": 1222, "negative_doc_idx": 5736, "iteration": 453}
+{"query": "What are the main functions of the facial nerve root in terms of sensory innervation?", "positive_doc_idx": 13008, "negative_doc_idx": 16232, "iteration": 454}
+{"query": "In what part of the face do the facial nerves pass through?", "positive_doc_idx": 13008, "negative_doc_idx": 16232, "iteration": 454}
+{"query": "What role does platelet aggregation play in thrombosis?", "positive_doc_idx": 303, "negative_doc_idx": 9777, "iteration": 455}
+{"query": "What are the most common causes of thrombopénias in adults?", "positive_doc_idx": 6318, "negative_doc_idx": 3691, "iteration": 458}
+{"query": "How do PTIs affect the prognosis of thrombopénias in adults?", "positive_doc_idx": 6318, "negative_doc_idx": 3691, "iteration": 458}
+{"query": "How often do cancer patients need to be hospitalized due to their condition?", "positive_doc_idx": 3125, "negative_doc_idx": 6054, "iteration": 462}
+{"query": "What are the main causes of death in cancer patients according to statistics?", "positive_doc_idx": 3125, "negative_doc_idx": 6054, "iteration": 462}
+{"query": "What is the most likely cause of the patient's symptoms described in the document?", "positive_doc_idx": 8128, "negative_doc_idx": 223, "iteration": 463}
+{"query": "In what order would you conduct further diagnostic tests for this patient based on the information provided?", "positive_doc_idx": 8128, "negative_doc_idx": 223, "iteration": 463}
+{"query": "What is the primary difference between imaging techniques like MRI and CT scans?", "positive_doc_idx": 2035, "negative_doc_idx": 3873, "iteration": 466}
+{"query": "How do different types of vascular images differ in terms of their appearance under MRI?", "positive_doc_idx": 2035, "negative_doc_idx": 3873, "iteration": 466}
+{"query": "Quelle est la principale cause de la maladie du diabète ?", "positive_doc_idx": 13284, "negative_doc_idx": 16466, "iteration": 467}
+{"query": "Comment est géré un mal de tête après un coup de pouce ?", "positive_doc_idx": 13284, "negative_doc_idx": 16466, "iteration": 467}
+{"query": "According to the document, what are the different situations where the diagnosis of a lumbar spine pain might be indicated?", "positive_doc_idx": 13626, "negative_doc_idx": 17997, "iteration": 470}
+{"query": "Quelle est l'origine précoce de la BPCO (Bronchiectasis) chez les patients qui présentent une insuffisance respiratoire aiguë?", "positive_doc_idx": 8108, "negative_doc_idx": 19523, "iteration": 471}
+{"query": "What is the most common cause of traumatic brain injury?", "positive_doc_idx": 2023, "negative_doc_idx": 17945, "iteration": 473}
+{"query": "Which of the following drugs has been shown to reduce the risk of postpartum hemorrhage?", "positive_doc_idx": 2023, "negative_doc_idx": 17945, "iteration": 473}
+{"query": "In the context of the provided document, how did the author utilize language arts education to help patients cope with their stressful situations?", "positive_doc_idx": 2979, "negative_doc_idx": 16723, "iteration": 476}
+{"query": "According to the information presented, what method did the author employ to facilitate better understanding and communication among patients and their families affected by severe illnesses? Q1: What was the primary focus of the research conducted", "positive_doc_idx": 2979, "negative_doc_idx": 16723, "iteration": 476}
+{"query": "Quel est l'effet initial de l'infection chez une personne ayant des symptômes", "positive_doc_idx": 12974, "negative_doc_idx": 8338, "iteration": 479}
+{"query": "What is the clinical presentation of the carcinoma epidermoïde ulcerative?", "positive_doc_idx": 2393, "negative_doc_idx": 1484, "iteration": 480}
+{"query": "What are the typical radiographic findings associated with the carcinoma epidermoïde ulcerative?", "positive_doc_idx": 2393, "negative_doc_idx": 1484, "iteration": 480}
+{"query": "How long does it take for the JLD to order the main level with a difference effect?", "positive_doc_idx": 17732, "negative_doc_idx": 1974, "iteration": 481}
+{"query": "When is the Commission DCP responsible for evaluating admissions into SPC?", "positive_doc_idx": 17732, "negative_doc_idx": 1974, "iteration": 481}
+{"query": "How does the diagnosis of occlusions veineuses rétiniennes differ between forms?", "positive_doc_idx": 12270, "negative_doc_idx": 12533, "iteration": 483}
+{"query": "¿Cómo se llama el medicamento que normalmente se usa para tratar dolores excesivos de noción?", "positive_doc_idx": 2629, "negative_doc_idx": 17671, "iteration": 484}
+{"query": "Qui est responsable de la réaction de rétention de calcium dans les os ?", "positive_doc_idx": 5848, "negative_doc_idx": 17604, "iteration": 485}
+{"query": "Quelle est la forme de répétition de la réaction de rétention de calcium ?", "positive_doc_idx": 5848, "negative_doc_idx": 17604, "iteration": 485}
+{"query": "Why is it necessary to obtain a death certificate if someone dies without leaving a will?", "positive_doc_idx": 7297, "negative_doc_idx": 113, "iteration": 486}
+{"query": "When does the law allow for obtaining a death certificate? Is there any limitation or exception? Please explain your reasoning.", "positive_doc_idx": 7297, "negative_doc_idx": 113, "iteration": 486}
+{"query": "What is the primary diagnostic criterion for sepsis according to the guidelines?", "positive_doc_idx": 7886, "negative_doc_idx": 6752, "iteration": 490}
+{"query": "In which scenario would a positive blood culture be particularly useful?", "positive_doc_idx": 7886, "negative_doc_idx": 6752, "iteration": 490}
+{"query": "What is the primary function of the Glomerular Filtration Rate (GFR)?", "positive_doc_idx": 1100, "negative_doc_idx": 14628, "iteration": 491}
+{"query": "How does the Renin-Angiotensin System contribute to hypertension and kidney dysfunction?", "positive_doc_idx": 1100, "negative_doc_idx": 14628, "iteration": 491}
+{"query": "La fréquence du cancer du côlon chez les patients ayant accès à un dépistage de colon n'est-elle pas constante ?", "positive_doc_idx": 1449, "negative_doc_idx": 13181, "iteration": 492}
+{"query": "Quels sont les facteurs associés à l'augmentation du risque de cancer du côlon ?", "positive_doc_idx": 1449, "negative_doc_idx": 13181, "iteration": 492}
+{"query": "What is the primary reason for requiring a criminal record check after sexual assault?", "positive_doc_idx": 7243, "negative_doc_idx": 13551, "iteration": 496}
+{"query": "How often do prosecutors typically conduct background checks before charging someone with a crime like sexual assault?", "positive_doc_idx": 7243, "negative_doc_idx": 13551, "iteration": 496}
+{"query": "Quelle est la différence principale entre une otite moyenne aiguë et une otite externe ?", "positive_doc_idx": 16240, "negative_doc_idx": 1536, "iteration": 498}
+{"query": "Comment est formulé le diagnostic d'otite moyenne aiguë ?", "positive_doc_idx": 16240, "negative_doc_idx": 1536, "iteration": 498}
+{"query": "\"What is the most common side effect of Amoxicillin?\"", "positive_doc_idx": 10444, "negative_doc_idx": 13642, "iteration": 499}
+{"query": "\"How does Metronidazole work in the treatment of gastrointestinal colitis?\"", "positive_doc_idx": 10444, "negative_doc_idx": 13642, "iteration": 499}
